@@ -1,0 +1,8 @@
+# Configuracion personal de Obsidian (cada uno tiene la suya)
+.obsidian/
+.trash/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+desktop.ini
