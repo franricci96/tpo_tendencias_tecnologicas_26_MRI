@@ -59,6 +59,8 @@ Si alguien no puede en un hito, lo avisa antes y se intercambia el rol con otro 
 
 - [ ] Mismo ancla (`FU35-0168`) y mismas dos restricciones.
 - [ ] Ningún invariante de CONTEXTO.md roto; estados con el vocabulario vigente.
+- [ ] Respeta el aislamiento entre instituciones y cómo carga cada una (manual en el ancla, conector en B).
+- [ ] Todo número heredado de otro hito sigue valiendo en el modelo nuevo.
 - [ ] Cada dato, supuesto e hipótesis rotulado; ningún número inventado (demanda, clientes, mediciones).
 - [ ] Al menos una fuente primaria con entidad, título, versión/fecha y URL, y qué NO demuestra.
 - [ ] Verificación humana real: quién abrió la fuente y qué comprobó.

@@ -27,7 +27,7 @@
       <rect x="450" y="110" width="170" height="50" rx="6" fill="#E8EEF8" stroke="#1F3864"/>
       <text x="535" y="131" font-weight="700">DimEstudiante</text><text x="535" y="149" font-size="11.5">(seudónimo)</text>
       <rect x="870" y="200" width="125" height="62" rx="6" fill="#E8EEF8" stroke="#1F3864"/>
-      <text x="932" y="236" font-weight="700">DimPerfil</text>
+      <text x="932" y="227" font-weight="700">DimCarrera</text><text x="932" y="245" font-size="11.5">· perfil</text>
       <rect x="230" y="310" width="200" height="50" rx="6" fill="#E8EEF8" stroke="#1F3864"/>
       <text x="330" y="331" font-weight="700">DimFecha</text><text x="330" y="349" font-size="11.5">evidencia / recepción</text>
       <rect x="450" y="310" width="170" height="50" rx="6" fill="#E8EEF8" stroke="#1F3864"/>
@@ -53,7 +53,7 @@
   <g font-size="11.5" fill="#595959">
     <text x="118" y="140">validación</text>
     <text x="338" y="120">deduplicado por</text><text x="338" y="134">institución + ID</text>
-    <text x="748" y="140">compuerta KPI 3</text>
-    <text x="15" y="390">Fuentes (ámbar) cargan los hechos con validación y control de cobertura; las dimensiones (azul claro) filtran los hechos (1:N). Los hechos no se unen entre sí.</text>
+    <text x="748" y="126">compuerta KPI 3:</text><text x="748" y="140">cierres de carga (ancla)</text><text x="748" y="154">y manifiestos (B)</text>
+    <text x="15" y="390">Fuentes (ámbar) cargan los hechos con validación y control de cobertura; las dimensiones (azul claro) filtran los hechos (1:N). Los hechos no se unen entre sí ni se agregan instituciones.</text>
   </g>
 </svg>
