@@ -1,0 +1,701 @@
+﻿org_id,org_tipo,region_ficticia,tamano_hipotetico,conectividad_hipotetica,sistema_existente_hipotetico,madurez_digital_hipotetica,criticidad_servicio_hipotetica,restriccion_presupuesto_hipotetica,necesidad_educativa_hipotetica
+FU35-0001,Universidad,Valle Ficticio,mediana,fibra_disponible,LMS_SiMS,media,alta,media,integracion_identidad
+FU35-0002,Universidad,Region Austral Ficticia,pequena,movil_predominante,LMS_SiMS,alta,baja,media,gestion_espacios
+FU35-0003,Universidad,Ciudad Central Ficticia,micro,conectividad_mixta,LMS_CSV,media,baja,alta,credenciales_competencias
+FU35-0004,Universidad,Region Austral Ficticia,pequena,fibra_disponible,ERP_APIs,media,baja,media,accesibilidad_contenido
+FU35-0005,Universidad,Valle Ficticio,pequena,movil_predominante,sistemas_heterogeneos,alta,baja,baja,seguimiento_tutorias
+FU35-0006,Universidad,Sierra Ficticia,pequena,conectividad_mixta,sistemas_heterogeneos,baja,alta,alta,integracion_identidad
+FU35-0007,Universidad,Region Austral Ficticia,mediana,banda_ancha_variable,sistemas_heterogeneos,alta,alta,alta,accesibilidad_contenido
+FU35-0008,Universidad,Valle Ficticio,pequena,banda_ancha_variable,sistemas_heterogeneos,alta,media,media,colaboracion_institucional
+FU35-0009,Universidad,Sierra Ficticia,mediana,conectividad_mixta,LMS_CSV,baja,media,alta,colaboracion_institucional
+FU35-0010,Universidad,Region Austral Ficticia,pequena,banda_ancha_variable,sistemas_heterogeneos,media,alta,alta,gestion_espacios
+FU35-0011,Universidad,Ciudad Central Ficticia,micro,movil_predominante,LMS_CSV,alta,media,media,seguimiento_tutorias
+FU35-0012,Universidad,Sierra Ficticia,micro,movil_predominante,correo_hoja_calculo,media,alta,baja,credenciales_competencias
+FU35-0013,Universidad,Valle Ficticio,micro,movil_predominante,correo_hoja_calculo,alta,alta,media,integracion_identidad
+FU35-0014,Universidad,Ciudad Central Ficticia,mediana,conectividad_mixta,ERP_APIs,alta,media,media,colaboracion_institucional
+FU35-0015,Universidad,Valle Ficticio,pequena,conectividad_mixta,correo_hoja_calculo,alta,baja,media,seguimiento_tutorias
+FU35-0016,Universidad,Costa Ficticia,mediana,banda_ancha_variable,sistemas_heterogeneos,alta,baja,alta,integracion_identidad
+FU35-0017,Universidad,Sierra Ficticia,pequena,fibra_disponible,sistemas_heterogeneos,media,alta,alta,colaboracion_institucional
+FU35-0018,Universidad,Ciudad Central Ficticia,mediana,conectividad_mixta,ERP_APIs,media,baja,alta,accesibilidad_contenido
+FU35-0019,Universidad,Costa Ficticia,pequena,fibra_disponible,ERP_APIs,alta,baja,alta,colaboracion_institucional
+FU35-0020,Universidad,Costa Ficticia,pequena,conectividad_mixta,sistemas_heterogeneos,media,alta,media,integracion_identidad
+FU35-0021,Universidad,Valle Ficticio,grande,conectividad_mixta,ERP_APIs,alta,alta,alta,credenciales_competencias
+FU35-0022,Universidad,Valle Ficticio,pequena,fibra_disponible,LMS_CSV,media,media,alta,colaboracion_institucional
+FU35-0023,Universidad,Costa Ficticia,pequena,banda_ancha_variable,ERP_APIs,media,media,baja,colaboracion_institucional
+FU35-0024,Universidad,Ciudad Central Ficticia,micro,conectividad_mixta,LMS_SiMS,baja,baja,alta,seguimiento_tutorias
+FU35-0025,Universidad,Costa Ficticia,mediana,conectividad_mixta,sistemas_heterogeneos,alta,alta,alta,colaboracion_institucional
+FU35-0026,Universidad,Sierra Ficticia,mediana,banda_ancha_variable,ERP_APIs,media,alta,alta,seguimiento_tutorias
+FU35-0027,Universidad,Sierra Ficticia,mediana,fibra_disponible,correo_hoja_calculo,media,media,baja,colaboracion_institucional
+FU35-0028,Universidad,Sierra Ficticia,pequena,conectividad_mixta,sistemas_heterogeneos,media,alta,media,laboratorios_remotos
+FU35-0029,Universidad,Valle Ficticio,micro,movil_predominante,correo_hoja_calculo,baja,media,alta,integracion_identidad
+FU35-0030,Universidad,Costa Ficticia,pequena,fibra_disponible,sistemas_heterogeneos,media,alta,baja,accesibilidad_contenido
+FU35-0031,Universidad,Valle Ficticio,grande,conectividad_mixta,LMS_CSV,media,baja,alta,integracion_identidad
+FU35-0032,Universidad,Ciudad Central Ficticia,micro,banda_ancha_variable,LMS_CSV,baja,baja,alta,colaboracion_institucional
+FU35-0033,Universidad,Region Austral Ficticia,mediana,banda_ancha_variable,LMS_SiMS,media,media,alta,accesibilidad_contenido
+FU35-0034,Universidad,Ciudad Central Ficticia,pequena,banda_ancha_variable,sistemas_heterogeneos,media,baja,media,laboratorios_remotos
+FU35-0035,Universidad,Valle Ficticio,grande,conectividad_mixta,LMS_SiMS,media,baja,baja,integracion_identidad
+FU35-0036,Universidad,Region Austral Ficticia,mediana,conectividad_mixta,correo_hoja_calculo,baja,alta,baja,colaboracion_institucional
+FU35-0037,Universidad,Ciudad Central Ficticia,micro,conectividad_mixta,ERP_APIs,alta,media,media,accesibilidad_contenido
+FU35-0038,Universidad,Sierra Ficticia,grande,banda_ancha_variable,LMS_CSV,alta,baja,media,accesibilidad_contenido
+FU35-0039,Universidad,Costa Ficticia,pequena,movil_predominante,correo_hoja_calculo,media,alta,media,colaboracion_institucional
+FU35-0040,Universidad,Region Austral Ficticia,pequena,fibra_disponible,LMS_SiMS,baja,media,alta,integracion_identidad
+FU35-0041,Universidad,Ciudad Central Ficticia,micro,fibra_disponible,LMS_CSV,alta,baja,media,colaboracion_institucional
+FU35-0042,Universidad,Sierra Ficticia,pequena,movil_predominante,LMS_SiMS,media,alta,baja,accesibilidad_contenido
+FU35-0043,Universidad,Ciudad Central Ficticia,pequena,fibra_disponible,LMS_SiMS,alta,alta,alta,colaboracion_institucional
+FU35-0044,Universidad,Ciudad Central Ficticia,pequena,banda_ancha_variable,LMS_CSV,alta,alta,baja,credenciales_competencias
+FU35-0045,Universidad,Ciudad Central Ficticia,pequena,fibra_disponible,ERP_APIs,baja,alta,media,seguimiento_tutorias
+FU35-0046,Universidad,Sierra Ficticia,micro,movil_predominante,correo_hoja_calculo,media,alta,baja,accesibilidad_contenido
+FU35-0047,Universidad,Costa Ficticia,micro,movil_predominante,LMS_CSV,media,baja,media,credenciales_competencias
+FU35-0048,Universidad,Ciudad Central Ficticia,mediana,movil_predominante,LMS_SiMS,media,media,alta,integracion_identidad
+FU35-0049,Universidad,Valle Ficticio,pequena,movil_predominante,sistemas_heterogeneos,baja,alta,baja,integracion_identidad
+FU35-0050,Universidad,Sierra Ficticia,mediana,movil_predominante,ERP_APIs,media,baja,baja,gestion_espacios
+FU35-0051,Universidad,Valle Ficticio,pequena,conectividad_mixta,ERP_APIs,baja,baja,alta,integracion_identidad
+FU35-0052,Universidad,Ciudad Central Ficticia,mediana,banda_ancha_variable,ERP_APIs,baja,alta,media,laboratorios_remotos
+FU35-0053,Universidad,Sierra Ficticia,pequena,fibra_disponible,LMS_CSV,media,alta,baja,colaboracion_institucional
+FU35-0054,Universidad,Sierra Ficticia,mediana,movil_predominante,correo_hoja_calculo,baja,media,alta,accesibilidad_contenido
+FU35-0055,Universidad,Sierra Ficticia,mediana,conectividad_mixta,LMS_SiMS,baja,alta,baja,accesibilidad_contenido
+FU35-0056,Universidad,Costa Ficticia,pequena,banda_ancha_variable,sistemas_heterogeneos,media,baja,media,gestion_espacios
+FU35-0057,Universidad,Sierra Ficticia,grande,banda_ancha_variable,LMS_CSV,baja,alta,alta,credenciales_competencias
+FU35-0058,Universidad,Valle Ficticio,pequena,fibra_disponible,correo_hoja_calculo,media,baja,alta,gestion_espacios
+FU35-0059,Universidad,Region Austral Ficticia,micro,movil_predominante,correo_hoja_calculo,media,baja,media,seguimiento_tutorias
+FU35-0060,Universidad,Sierra Ficticia,mediana,conectividad_mixta,sistemas_heterogeneos,media,alta,baja,colaboracion_institucional
+FU35-0061,Universidad,Valle Ficticio,pequena,conectividad_mixta,sistemas_heterogeneos,media,alta,media,gestion_espacios
+FU35-0062,Universidad,Region Austral Ficticia,micro,conectividad_mixta,ERP_APIs,media,media,alta,accesibilidad_contenido
+FU35-0063,Universidad,Ciudad Central Ficticia,grande,movil_predominante,sistemas_heterogeneos,media,media,alta,credenciales_competencias
+FU35-0064,Universidad,Sierra Ficticia,pequena,movil_predominante,LMS_CSV,media,media,baja,accesibilidad_contenido
+FU35-0065,Universidad,Sierra Ficticia,mediana,banda_ancha_variable,correo_hoja_calculo,alta,alta,baja,colaboracion_institucional
+FU35-0066,Universidad,Ciudad Central Ficticia,micro,banda_ancha_variable,LMS_CSV,baja,alta,alta,seguimiento_tutorias
+FU35-0067,Universidad,Valle Ficticio,micro,fibra_disponible,ERP_APIs,media,media,baja,gestion_espacios
+FU35-0068,Universidad,Ciudad Central Ficticia,mediana,banda_ancha_variable,LMS_CSV,media,baja,alta,credenciales_competencias
+FU35-0069,Universidad,Sierra Ficticia,mediana,conectividad_mixta,LMS_SiMS,baja,baja,media,seguimiento_tutorias
+FU35-0070,Universidad,Sierra Ficticia,pequena,fibra_disponible,correo_hoja_calculo,baja,media,media,seguimiento_tutorias
+FU35-0071,Universidad,Valle Ficticio,mediana,movil_predominante,LMS_SiMS,media,baja,media,integracion_identidad
+FU35-0072,Universidad,Sierra Ficticia,micro,fibra_disponible,LMS_CSV,media,alta,media,credenciales_competencias
+FU35-0073,Universidad,Valle Ficticio,mediana,banda_ancha_variable,LMS_SiMS,media,baja,baja,laboratorios_remotos
+FU35-0074,Universidad,Region Austral Ficticia,micro,fibra_disponible,ERP_APIs,media,media,baja,laboratorios_remotos
+FU35-0075,Universidad,Valle Ficticio,mediana,fibra_disponible,sistemas_heterogeneos,alta,baja,baja,colaboracion_institucional
+FU35-0076,Universidad,Ciudad Central Ficticia,micro,banda_ancha_variable,correo_hoja_calculo,baja,media,alta,credenciales_competencias
+FU35-0077,Universidad,Ciudad Central Ficticia,grande,movil_predominante,correo_hoja_calculo,alta,alta,baja,integracion_identidad
+FU35-0078,Universidad,Ciudad Central Ficticia,mediana,movil_predominante,LMS_SiMS,alta,alta,media,seguimiento_tutorias
+FU35-0079,Universidad,Ciudad Central Ficticia,pequena,movil_predominante,LMS_SiMS,alta,baja,media,integracion_identidad
+FU35-0080,Universidad,Costa Ficticia,micro,banda_ancha_variable,LMS_SiMS,media,alta,alta,colaboracion_institucional
+FU35-0081,Universidad,Costa Ficticia,mediana,movil_predominante,sistemas_heterogeneos,media,alta,alta,seguimiento_tutorias
+FU35-0082,Universidad,Costa Ficticia,pequena,conectividad_mixta,LMS_SiMS,alta,media,media,integracion_identidad
+FU35-0083,Universidad,Costa Ficticia,mediana,banda_ancha_variable,correo_hoja_calculo,baja,alta,baja,integracion_identidad
+FU35-0084,Universidad,Region Austral Ficticia,mediana,banda_ancha_variable,correo_hoja_calculo,alta,alta,alta,gestion_espacios
+FU35-0085,Universidad,Valle Ficticio,mediana,fibra_disponible,LMS_CSV,baja,baja,media,seguimiento_tutorias
+FU35-0086,Universidad,Ciudad Central Ficticia,micro,fibra_disponible,LMS_CSV,alta,alta,alta,accesibilidad_contenido
+FU35-0087,Universidad,Region Austral Ficticia,pequena,fibra_disponible,LMS_CSV,media,baja,baja,integracion_identidad
+FU35-0088,Universidad,Ciudad Central Ficticia,grande,banda_ancha_variable,LMS_SiMS,media,media,baja,colaboracion_institucional
+FU35-0089,Universidad,Valle Ficticio,micro,conectividad_mixta,LMS_SiMS,baja,media,baja,credenciales_competencias
+FU35-0090,Universidad,Costa Ficticia,pequena,banda_ancha_variable,LMS_SiMS,alta,media,baja,credenciales_competencias
+FU35-0091,Universidad,Costa Ficticia,grande,conectividad_mixta,LMS_CSV,baja,alta,alta,credenciales_competencias
+FU35-0092,Universidad,Sierra Ficticia,grande,banda_ancha_variable,sistemas_heterogeneos,alta,alta,media,credenciales_competencias
+FU35-0093,Universidad,Region Austral Ficticia,mediana,movil_predominante,sistemas_heterogeneos,baja,alta,baja,integracion_identidad
+FU35-0094,Universidad,Costa Ficticia,micro,banda_ancha_variable,LMS_SiMS,media,baja,alta,accesibilidad_contenido
+FU35-0095,Universidad,Costa Ficticia,micro,movil_predominante,sistemas_heterogeneos,alta,alta,alta,laboratorios_remotos
+FU35-0096,Universidad,Valle Ficticio,micro,movil_predominante,ERP_APIs,alta,alta,media,gestion_espacios
+FU35-0097,Universidad,Sierra Ficticia,grande,banda_ancha_variable,ERP_APIs,alta,baja,baja,seguimiento_tutorias
+FU35-0098,Universidad,Region Austral Ficticia,grande,movil_predominante,LMS_SiMS,alta,media,media,accesibilidad_contenido
+FU35-0099,Universidad,Sierra Ficticia,pequena,movil_predominante,ERP_APIs,media,baja,alta,accesibilidad_contenido
+FU35-0100,Universidad,Costa Ficticia,pequena,movil_predominante,correo_hoja_calculo,media,media,alta,accesibilidad_contenido
+FU35-0101,Universidad,Region Austral Ficticia,mediana,fibra_disponible,sistemas_heterogeneos,alta,media,media,accesibilidad_contenido
+FU35-0102,Universidad,Region Austral Ficticia,pequena,movil_predominante,ERP_APIs,alta,alta,media,colaboracion_institucional
+FU35-0103,Universidad,Ciudad Central Ficticia,mediana,conectividad_mixta,LMS_CSV,media,baja,media,accesibilidad_contenido
+FU35-0104,Universidad,Sierra Ficticia,pequena,banda_ancha_variable,sistemas_heterogeneos,media,media,alta,gestion_espacios
+FU35-0105,Universidad,Region Austral Ficticia,pequena,fibra_disponible,LMS_SiMS,alta,alta,media,accesibilidad_contenido
+FU35-0106,Universidad,Costa Ficticia,pequena,banda_ancha_variable,ERP_APIs,alta,baja,baja,laboratorios_remotos
+FU35-0107,Universidad,Valle Ficticio,pequena,movil_predominante,LMS_CSV,media,alta,media,laboratorios_remotos
+FU35-0108,Universidad,Valle Ficticio,grande,fibra_disponible,LMS_CSV,baja,alta,baja,seguimiento_tutorias
+FU35-0109,Universidad,Costa Ficticia,pequena,conectividad_mixta,LMS_CSV,baja,alta,alta,integracion_identidad
+FU35-0110,Universidad,Valle Ficticio,mediana,movil_predominante,correo_hoja_calculo,alta,baja,media,colaboracion_institucional
+FU35-0111,Universidad,Costa Ficticia,micro,banda_ancha_variable,ERP_APIs,alta,alta,baja,colaboracion_institucional
+FU35-0112,Universidad,Costa Ficticia,pequena,movil_predominante,LMS_CSV,media,media,alta,seguimiento_tutorias
+FU35-0113,Universidad,Ciudad Central Ficticia,micro,movil_predominante,LMS_SiMS,media,alta,baja,credenciales_competencias
+FU35-0114,Universidad,Region Austral Ficticia,micro,conectividad_mixta,LMS_SiMS,media,alta,media,gestion_espacios
+FU35-0115,Universidad,Costa Ficticia,micro,fibra_disponible,correo_hoja_calculo,alta,media,media,accesibilidad_contenido
+FU35-0116,Universidad,Valle Ficticio,pequena,fibra_disponible,correo_hoja_calculo,baja,baja,alta,accesibilidad_contenido
+FU35-0117,Universidad,Ciudad Central Ficticia,pequena,movil_predominante,LMS_CSV,baja,alta,baja,integracion_identidad
+FU35-0118,Universidad,Valle Ficticio,micro,movil_predominante,sistemas_heterogeneos,baja,baja,alta,gestion_espacios
+FU35-0119,Universidad,Region Austral Ficticia,mediana,fibra_disponible,LMS_CSV,baja,baja,alta,credenciales_competencias
+FU35-0120,Universidad,Costa Ficticia,pequena,banda_ancha_variable,sistemas_heterogeneos,media,alta,baja,integracion_identidad
+FU35-0121,Universidad,Valle Ficticio,micro,movil_predominante,LMS_SiMS,alta,baja,media,seguimiento_tutorias
+FU35-0122,Universidad,Valle Ficticio,mediana,fibra_disponible,correo_hoja_calculo,alta,alta,baja,gestion_espacios
+FU35-0123,Universidad,Costa Ficticia,mediana,banda_ancha_variable,correo_hoja_calculo,baja,alta,alta,laboratorios_remotos
+FU35-0124,Universidad,Valle Ficticio,grande,fibra_disponible,correo_hoja_calculo,baja,alta,baja,gestion_espacios
+FU35-0125,Universidad,Valle Ficticio,pequena,conectividad_mixta,LMS_CSV,media,baja,media,accesibilidad_contenido
+FU35-0126,Universidad,Region Austral Ficticia,grande,fibra_disponible,LMS_SiMS,alta,media,media,colaboracion_institucional
+FU35-0127,Universidad,Valle Ficticio,pequena,movil_predominante,LMS_SiMS,media,media,media,colaboracion_institucional
+FU35-0128,Universidad,Valle Ficticio,mediana,fibra_disponible,LMS_SiMS,alta,baja,baja,credenciales_competencias
+FU35-0129,Universidad,Costa Ficticia,mediana,conectividad_mixta,sistemas_heterogeneos,baja,alta,media,laboratorios_remotos
+FU35-0130,Universidad,Region Austral Ficticia,mediana,conectividad_mixta,LMS_SiMS,alta,alta,alta,accesibilidad_contenido
+FU35-0131,Universidad,Sierra Ficticia,micro,conectividad_mixta,correo_hoja_calculo,media,media,baja,gestion_espacios
+FU35-0132,Universidad,Sierra Ficticia,mediana,conectividad_mixta,LMS_CSV,alta,media,baja,credenciales_competencias
+FU35-0133,Universidad,Ciudad Central Ficticia,pequena,fibra_disponible,sistemas_heterogeneos,baja,baja,alta,credenciales_competencias
+FU35-0134,Universidad,Ciudad Central Ficticia,pequena,conectividad_mixta,ERP_APIs,baja,baja,media,seguimiento_tutorias
+FU35-0135,Universidad,Ciudad Central Ficticia,pequena,conectividad_mixta,sistemas_heterogeneos,media,alta,alta,laboratorios_remotos
+FU35-0136,Universidad,Costa Ficticia,mediana,conectividad_mixta,sistemas_heterogeneos,alta,baja,baja,seguimiento_tutorias
+FU35-0137,Universidad,Sierra Ficticia,pequena,banda_ancha_variable,correo_hoja_calculo,baja,media,baja,accesibilidad_contenido
+FU35-0138,Universidad,Costa Ficticia,mediana,banda_ancha_variable,correo_hoja_calculo,alta,baja,alta,integracion_identidad
+FU35-0139,Universidad,Valle Ficticio,grande,conectividad_mixta,correo_hoja_calculo,alta,media,alta,credenciales_competencias
+FU35-0140,Universidad,Valle Ficticio,pequena,conectividad_mixta,ERP_APIs,media,baja,media,colaboracion_institucional
+FU35-0141,Universidad,Ciudad Central Ficticia,micro,banda_ancha_variable,LMS_CSV,media,baja,baja,integracion_identidad
+FU35-0142,Universidad,Costa Ficticia,pequena,movil_predominante,LMS_SiMS,baja,alta,baja,colaboracion_institucional
+FU35-0143,Universidad,Sierra Ficticia,pequena,movil_predominante,sistemas_heterogeneos,alta,baja,media,integracion_identidad
+FU35-0144,Universidad,Costa Ficticia,micro,conectividad_mixta,correo_hoja_calculo,baja,media,media,gestion_espacios
+FU35-0145,Universidad,Costa Ficticia,mediana,movil_predominante,ERP_APIs,baja,baja,baja,seguimiento_tutorias
+FU35-0146,Universidad,Costa Ficticia,pequena,fibra_disponible,sistemas_heterogeneos,media,baja,alta,laboratorios_remotos
+FU35-0147,Universidad,Ciudad Central Ficticia,pequena,conectividad_mixta,LMS_CSV,baja,baja,baja,accesibilidad_contenido
+FU35-0148,Universidad,Ciudad Central Ficticia,pequena,banda_ancha_variable,ERP_APIs,baja,baja,alta,gestion_espacios
+FU35-0149,Universidad,Region Austral Ficticia,grande,fibra_disponible,LMS_CSV,media,media,alta,gestion_espacios
+FU35-0150,Universidad,Costa Ficticia,mediana,banda_ancha_variable,ERP_APIs,media,alta,media,accesibilidad_contenido
+FU35-0151,Universidad,Costa Ficticia,pequena,fibra_disponible,sistemas_heterogeneos,alta,media,media,integracion_identidad
+FU35-0152,Universidad,Costa Ficticia,micro,movil_predominante,sistemas_heterogeneos,alta,alta,media,colaboracion_institucional
+FU35-0153,Universidad,Costa Ficticia,micro,banda_ancha_variable,LMS_SiMS,alta,media,alta,integracion_identidad
+FU35-0154,Universidad,Sierra Ficticia,mediana,conectividad_mixta,ERP_APIs,media,alta,alta,gestion_espacios
+FU35-0155,Universidad,Region Austral Ficticia,micro,conectividad_mixta,LMS_SiMS,baja,alta,media,integracion_identidad
+FU35-0156,Universidad,Costa Ficticia,pequena,conectividad_mixta,sistemas_heterogeneos,baja,baja,alta,integracion_identidad
+FU35-0157,Universidad,Ciudad Central Ficticia,mediana,fibra_disponible,LMS_SiMS,baja,alta,media,gestion_espacios
+FU35-0158,Universidad,Costa Ficticia,pequena,fibra_disponible,LMS_SiMS,media,media,baja,laboratorios_remotos
+FU35-0159,Universidad,Valle Ficticio,pequena,fibra_disponible,ERP_APIs,alta,alta,baja,laboratorios_remotos
+FU35-0160,Universidad,Ciudad Central Ficticia,micro,movil_predominante,ERP_APIs,alta,media,media,seguimiento_tutorias
+FU35-0161,Instituto terciario,Sierra Ficticia,mediana,movil_predominante,LMS_CSV,alta,baja,baja,integracion_identidad
+FU35-0162,Instituto terciario,Valle Ficticio,grande,fibra_disponible,LMS_SiMS,baja,baja,baja,seguimiento_tutorias
+FU35-0163,Instituto terciario,Sierra Ficticia,micro,fibra_disponible,sistemas_heterogeneos,baja,media,baja,accesibilidad_contenido
+FU35-0164,Instituto terciario,Valle Ficticio,mediana,conectividad_mixta,LMS_CSV,media,alta,baja,laboratorios_remotos
+FU35-0165,Instituto terciario,Region Austral Ficticia,mediana,banda_ancha_variable,LMS_SiMS,alta,media,media,gestion_espacios
+FU35-0166,Instituto terciario,Sierra Ficticia,mediana,banda_ancha_variable,correo_hoja_calculo,media,baja,baja,laboratorios_remotos
+FU35-0167,Instituto terciario,Ciudad Central Ficticia,pequena,banda_ancha_variable,ERP_APIs,media,media,alta,gestion_espacios
+FU35-0168,Instituto terciario,Region Austral Ficticia,mediana,conectividad_mixta,sistemas_heterogeneos,media,alta,media,credenciales_competencias
+FU35-0169,Instituto terciario,Sierra Ficticia,mediana,banda_ancha_variable,correo_hoja_calculo,alta,baja,baja,integracion_identidad
+FU35-0170,Instituto terciario,Region Austral Ficticia,pequena,movil_predominante,LMS_SiMS,media,media,alta,laboratorios_remotos
+FU35-0171,Instituto terciario,Sierra Ficticia,pequena,movil_predominante,correo_hoja_calculo,alta,alta,alta,seguimiento_tutorias
+FU35-0172,Instituto terciario,Region Austral Ficticia,pequena,fibra_disponible,correo_hoja_calculo,alta,alta,alta,integracion_identidad
+FU35-0173,Instituto terciario,Sierra Ficticia,pequena,conectividad_mixta,correo_hoja_calculo,media,baja,alta,accesibilidad_contenido
+FU35-0174,Instituto terciario,Region Austral Ficticia,grande,conectividad_mixta,ERP_APIs,baja,media,media,seguimiento_tutorias
+FU35-0175,Instituto terciario,Valle Ficticio,micro,banda_ancha_variable,LMS_CSV,baja,alta,alta,colaboracion_institucional
+FU35-0176,Instituto terciario,Ciudad Central Ficticia,grande,banda_ancha_variable,correo_hoja_calculo,alta,alta,baja,colaboracion_institucional
+FU35-0177,Instituto terciario,Costa Ficticia,mediana,fibra_disponible,ERP_APIs,alta,baja,alta,accesibilidad_contenido
+FU35-0178,Instituto terciario,Valle Ficticio,pequena,movil_predominante,LMS_SiMS,baja,baja,media,gestion_espacios
+FU35-0179,Instituto terciario,Valle Ficticio,micro,banda_ancha_variable,LMS_SiMS,media,baja,alta,integracion_identidad
+FU35-0180,Instituto terciario,Costa Ficticia,pequena,fibra_disponible,correo_hoja_calculo,media,alta,alta,colaboracion_institucional
+FU35-0181,Instituto terciario,Ciudad Central Ficticia,mediana,movil_predominante,sistemas_heterogeneos,alta,baja,baja,seguimiento_tutorias
+FU35-0182,Instituto terciario,Valle Ficticio,pequena,conectividad_mixta,LMS_CSV,alta,alta,alta,colaboracion_institucional
+FU35-0183,Instituto terciario,Sierra Ficticia,pequena,conectividad_mixta,LMS_CSV,baja,media,alta,colaboracion_institucional
+FU35-0184,Instituto terciario,Costa Ficticia,pequena,banda_ancha_variable,sistemas_heterogeneos,baja,alta,baja,credenciales_competencias
+FU35-0185,Instituto terciario,Sierra Ficticia,pequena,movil_predominante,correo_hoja_calculo,baja,media,alta,colaboracion_institucional
+FU35-0186,Instituto terciario,Sierra Ficticia,mediana,fibra_disponible,LMS_SiMS,alta,media,alta,gestion_espacios
+FU35-0187,Instituto terciario,Region Austral Ficticia,mediana,fibra_disponible,LMS_CSV,baja,alta,media,gestion_espacios
+FU35-0188,Instituto terciario,Valle Ficticio,micro,banda_ancha_variable,ERP_APIs,baja,media,alta,credenciales_competencias
+FU35-0189,Instituto terciario,Sierra Ficticia,pequena,fibra_disponible,LMS_CSV,baja,alta,media,laboratorios_remotos
+FU35-0190,Instituto terciario,Region Austral Ficticia,pequena,conectividad_mixta,correo_hoja_calculo,alta,alta,alta,colaboracion_institucional
+FU35-0191,Instituto terciario,Ciudad Central Ficticia,mediana,banda_ancha_variable,correo_hoja_calculo,alta,media,baja,seguimiento_tutorias
+FU35-0192,Instituto terciario,Ciudad Central Ficticia,mediana,conectividad_mixta,LMS_CSV,alta,media,media,integracion_identidad
+FU35-0193,Instituto terciario,Ciudad Central Ficticia,micro,conectividad_mixta,LMS_SiMS,media,baja,alta,accesibilidad_contenido
+FU35-0194,Instituto terciario,Valle Ficticio,mediana,fibra_disponible,sistemas_heterogeneos,media,alta,baja,seguimiento_tutorias
+FU35-0195,Instituto terciario,Sierra Ficticia,mediana,movil_predominante,LMS_CSV,media,media,media,colaboracion_institucional
+FU35-0196,Instituto terciario,Costa Ficticia,pequena,fibra_disponible,correo_hoja_calculo,baja,baja,baja,accesibilidad_contenido
+FU35-0197,Instituto terciario,Sierra Ficticia,micro,movil_predominante,LMS_SiMS,baja,alta,media,credenciales_competencias
+FU35-0198,Instituto terciario,Sierra Ficticia,pequena,banda_ancha_variable,sistemas_heterogeneos,alta,baja,alta,colaboracion_institucional
+FU35-0199,Instituto terciario,Sierra Ficticia,micro,banda_ancha_variable,correo_hoja_calculo,alta,media,media,seguimiento_tutorias
+FU35-0200,Instituto terciario,Costa Ficticia,mediana,conectividad_mixta,sistemas_heterogeneos,media,baja,baja,laboratorios_remotos
+FU35-0201,Instituto terciario,Ciudad Central Ficticia,mediana,fibra_disponible,ERP_APIs,media,alta,media,gestion_espacios
+FU35-0202,Instituto terciario,Valle Ficticio,mediana,conectividad_mixta,LMS_CSV,alta,baja,media,accesibilidad_contenido
+FU35-0203,Instituto terciario,Costa Ficticia,pequena,fibra_disponible,correo_hoja_calculo,media,baja,alta,gestion_espacios
+FU35-0204,Instituto terciario,Region Austral Ficticia,mediana,banda_ancha_variable,sistemas_heterogeneos,alta,alta,baja,accesibilidad_contenido
+FU35-0205,Instituto terciario,Valle Ficticio,mediana,movil_predominante,LMS_CSV,baja,media,baja,accesibilidad_contenido
+FU35-0206,Instituto terciario,Ciudad Central Ficticia,pequena,conectividad_mixta,ERP_APIs,baja,media,media,gestion_espacios
+FU35-0207,Instituto terciario,Region Austral Ficticia,pequena,banda_ancha_variable,LMS_CSV,media,media,alta,colaboracion_institucional
+FU35-0208,Instituto terciario,Region Austral Ficticia,mediana,fibra_disponible,LMS_SiMS,alta,media,media,accesibilidad_contenido
+FU35-0209,Instituto terciario,Costa Ficticia,grande,fibra_disponible,correo_hoja_calculo,baja,alta,media,seguimiento_tutorias
+FU35-0210,Instituto terciario,Costa Ficticia,grande,conectividad_mixta,LMS_SiMS,baja,baja,baja,laboratorios_remotos
+FU35-0211,Instituto terciario,Ciudad Central Ficticia,pequena,movil_predominante,correo_hoja_calculo,alta,baja,baja,colaboracion_institucional
+FU35-0212,Instituto terciario,Sierra Ficticia,pequena,fibra_disponible,sistemas_heterogeneos,media,media,alta,credenciales_competencias
+FU35-0213,Instituto terciario,Costa Ficticia,pequena,fibra_disponible,sistemas_heterogeneos,alta,alta,baja,colaboracion_institucional
+FU35-0214,Instituto terciario,Sierra Ficticia,pequena,fibra_disponible,LMS_SiMS,alta,baja,alta,credenciales_competencias
+FU35-0215,Instituto terciario,Sierra Ficticia,pequena,banda_ancha_variable,LMS_CSV,alta,baja,baja,colaboracion_institucional
+FU35-0216,Instituto terciario,Sierra Ficticia,micro,fibra_disponible,correo_hoja_calculo,media,baja,alta,seguimiento_tutorias
+FU35-0217,Instituto terciario,Region Austral Ficticia,mediana,fibra_disponible,LMS_CSV,alta,alta,baja,laboratorios_remotos
+FU35-0218,Instituto terciario,Sierra Ficticia,pequena,movil_predominante,LMS_CSV,baja,alta,baja,credenciales_competencias
+FU35-0219,Instituto terciario,Costa Ficticia,mediana,banda_ancha_variable,LMS_CSV,media,alta,baja,seguimiento_tutorias
+FU35-0220,Instituto terciario,Valle Ficticio,mediana,fibra_disponible,LMS_SiMS,baja,baja,media,seguimiento_tutorias
+FU35-0221,Instituto terciario,Ciudad Central Ficticia,pequena,movil_predominante,correo_hoja_calculo,alta,alta,baja,colaboracion_institucional
+FU35-0222,Instituto terciario,Costa Ficticia,mediana,conectividad_mixta,LMS_CSV,alta,media,alta,gestion_espacios
+FU35-0223,Instituto terciario,Sierra Ficticia,pequena,conectividad_mixta,correo_hoja_calculo,media,alta,media,credenciales_competencias
+FU35-0224,Instituto terciario,Sierra Ficticia,mediana,fibra_disponible,ERP_APIs,alta,alta,baja,seguimiento_tutorias
+FU35-0225,Instituto terciario,Valle Ficticio,mediana,banda_ancha_variable,LMS_SiMS,baja,baja,baja,seguimiento_tutorias
+FU35-0226,Instituto terciario,Sierra Ficticia,mediana,movil_predominante,ERP_APIs,baja,media,alta,credenciales_competencias
+FU35-0227,Instituto terciario,Region Austral Ficticia,micro,banda_ancha_variable,LMS_CSV,media,media,baja,integracion_identidad
+FU35-0228,Instituto terciario,Valle Ficticio,grande,fibra_disponible,LMS_CSV,alta,media,media,seguimiento_tutorias
+FU35-0229,Instituto terciario,Costa Ficticia,mediana,conectividad_mixta,LMS_SiMS,alta,alta,baja,gestion_espacios
+FU35-0230,Instituto terciario,Region Austral Ficticia,mediana,fibra_disponible,ERP_APIs,alta,alta,alta,seguimiento_tutorias
+FU35-0231,Instituto terciario,Sierra Ficticia,grande,movil_predominante,correo_hoja_calculo,baja,alta,baja,laboratorios_remotos
+FU35-0232,Instituto terciario,Costa Ficticia,micro,conectividad_mixta,correo_hoja_calculo,baja,baja,media,colaboracion_institucional
+FU35-0233,Instituto terciario,Ciudad Central Ficticia,mediana,fibra_disponible,LMS_SiMS,media,media,baja,integracion_identidad
+FU35-0234,Instituto terciario,Sierra Ficticia,grande,banda_ancha_variable,sistemas_heterogeneos,baja,alta,baja,gestion_espacios
+FU35-0235,Instituto terciario,Valle Ficticio,mediana,conectividad_mixta,LMS_SiMS,media,alta,media,gestion_espacios
+FU35-0236,Instituto terciario,Costa Ficticia,mediana,movil_predominante,LMS_CSV,alta,alta,media,colaboracion_institucional
+FU35-0237,Instituto terciario,Valle Ficticio,micro,banda_ancha_variable,correo_hoja_calculo,baja,media,alta,credenciales_competencias
+FU35-0238,Instituto terciario,Valle Ficticio,pequena,conectividad_mixta,ERP_APIs,baja,media,alta,accesibilidad_contenido
+FU35-0239,Instituto terciario,Ciudad Central Ficticia,pequena,conectividad_mixta,LMS_SiMS,alta,alta,media,integracion_identidad
+FU35-0240,Instituto terciario,Costa Ficticia,pequena,conectividad_mixta,correo_hoja_calculo,alta,alta,media,integracion_identidad
+FU35-0241,Instituto terciario,Region Austral Ficticia,pequena,banda_ancha_variable,ERP_APIs,media,alta,alta,laboratorios_remotos
+FU35-0242,Instituto terciario,Valle Ficticio,grande,banda_ancha_variable,sistemas_heterogeneos,alta,baja,media,colaboracion_institucional
+FU35-0243,Instituto terciario,Region Austral Ficticia,pequena,banda_ancha_variable,sistemas_heterogeneos,media,baja,baja,seguimiento_tutorias
+FU35-0244,Instituto terciario,Valle Ficticio,mediana,conectividad_mixta,LMS_SiMS,baja,baja,alta,integracion_identidad
+FU35-0245,Instituto terciario,Sierra Ficticia,micro,conectividad_mixta,LMS_CSV,media,media,media,gestion_espacios
+FU35-0246,Instituto terciario,Region Austral Ficticia,pequena,conectividad_mixta,correo_hoja_calculo,baja,media,baja,accesibilidad_contenido
+FU35-0247,Instituto terciario,Region Austral Ficticia,mediana,conectividad_mixta,correo_hoja_calculo,baja,alta,alta,colaboracion_institucional
+FU35-0248,Instituto terciario,Region Austral Ficticia,micro,banda_ancha_variable,ERP_APIs,baja,alta,media,credenciales_competencias
+FU35-0249,Instituto terciario,Region Austral Ficticia,mediana,banda_ancha_variable,correo_hoja_calculo,media,media,media,gestion_espacios
+FU35-0250,Instituto terciario,Costa Ficticia,pequena,conectividad_mixta,correo_hoja_calculo,alta,baja,alta,credenciales_competencias
+FU35-0251,Instituto terciario,Costa Ficticia,pequena,fibra_disponible,ERP_APIs,media,alta,baja,laboratorios_remotos
+FU35-0252,Instituto terciario,Region Austral Ficticia,pequena,banda_ancha_variable,ERP_APIs,media,baja,alta,colaboracion_institucional
+FU35-0253,Instituto terciario,Ciudad Central Ficticia,micro,movil_predominante,LMS_SiMS,alta,alta,alta,laboratorios_remotos
+FU35-0254,Instituto terciario,Region Austral Ficticia,pequena,movil_predominante,LMS_SiMS,baja,baja,alta,accesibilidad_contenido
+FU35-0255,Instituto terciario,Valle Ficticio,pequena,movil_predominante,LMS_CSV,media,baja,alta,credenciales_competencias
+FU35-0256,Instituto terciario,Valle Ficticio,micro,movil_predominante,LMS_SiMS,media,media,alta,accesibilidad_contenido
+FU35-0257,Instituto terciario,Costa Ficticia,pequena,movil_predominante,ERP_APIs,media,alta,baja,accesibilidad_contenido
+FU35-0258,Instituto terciario,Costa Ficticia,micro,movil_predominante,LMS_CSV,alta,alta,baja,accesibilidad_contenido
+FU35-0259,Instituto terciario,Costa Ficticia,micro,movil_predominante,LMS_CSV,alta,media,alta,integracion_identidad
+FU35-0260,Instituto terciario,Sierra Ficticia,mediana,banda_ancha_variable,correo_hoja_calculo,baja,alta,media,credenciales_competencias
+FU35-0261,Instituto terciario,Ciudad Central Ficticia,micro,banda_ancha_variable,LMS_CSV,alta,baja,baja,accesibilidad_contenido
+FU35-0262,Instituto terciario,Valle Ficticio,pequena,conectividad_mixta,ERP_APIs,media,alta,alta,credenciales_competencias
+FU35-0263,Instituto terciario,Region Austral Ficticia,micro,movil_predominante,sistemas_heterogeneos,baja,media,media,gestion_espacios
+FU35-0264,Instituto terciario,Costa Ficticia,mediana,conectividad_mixta,ERP_APIs,alta,alta,baja,accesibilidad_contenido
+FU35-0265,Instituto terciario,Sierra Ficticia,micro,conectividad_mixta,correo_hoja_calculo,baja,media,media,seguimiento_tutorias
+FU35-0266,Instituto terciario,Valle Ficticio,pequena,conectividad_mixta,correo_hoja_calculo,baja,baja,media,laboratorios_remotos
+FU35-0267,Instituto terciario,Costa Ficticia,grande,movil_predominante,LMS_SiMS,alta,baja,baja,laboratorios_remotos
+FU35-0268,Instituto terciario,Valle Ficticio,grande,fibra_disponible,sistemas_heterogeneos,media,alta,media,laboratorios_remotos
+FU35-0269,Instituto terciario,Ciudad Central Ficticia,mediana,movil_predominante,ERP_APIs,media,media,media,seguimiento_tutorias
+FU35-0270,Instituto terciario,Sierra Ficticia,pequena,movil_predominante,sistemas_heterogeneos,baja,baja,media,laboratorios_remotos
+FU35-0271,Instituto terciario,Costa Ficticia,pequena,movil_predominante,LMS_CSV,media,alta,alta,integracion_identidad
+FU35-0272,Instituto terciario,Costa Ficticia,pequena,conectividad_mixta,sistemas_heterogeneos,media,alta,alta,accesibilidad_contenido
+FU35-0273,Instituto terciario,Ciudad Central Ficticia,micro,movil_predominante,correo_hoja_calculo,media,media,alta,integracion_identidad
+FU35-0274,Instituto terciario,Sierra Ficticia,grande,fibra_disponible,correo_hoja_calculo,alta,baja,alta,colaboracion_institucional
+FU35-0275,Instituto terciario,Costa Ficticia,pequena,banda_ancha_variable,ERP_APIs,baja,alta,media,laboratorios_remotos
+FU35-0276,Instituto terciario,Costa Ficticia,grande,fibra_disponible,correo_hoja_calculo,media,media,media,laboratorios_remotos
+FU35-0277,Instituto terciario,Ciudad Central Ficticia,mediana,conectividad_mixta,LMS_CSV,media,baja,alta,laboratorios_remotos
+FU35-0278,Instituto terciario,Ciudad Central Ficticia,mediana,fibra_disponible,correo_hoja_calculo,media,media,baja,colaboracion_institucional
+FU35-0279,Instituto terciario,Region Austral Ficticia,pequena,fibra_disponible,sistemas_heterogeneos,alta,media,alta,integracion_identidad
+FU35-0280,Instituto terciario,Sierra Ficticia,grande,movil_predominante,correo_hoja_calculo,baja,media,baja,gestion_espacios
+FU35-0281,Instituto terciario,Costa Ficticia,pequena,conectividad_mixta,sistemas_heterogeneos,alta,alta,alta,credenciales_competencias
+FU35-0282,Instituto terciario,Ciudad Central Ficticia,pequena,banda_ancha_variable,ERP_APIs,baja,baja,media,seguimiento_tutorias
+FU35-0283,Instituto terciario,Ciudad Central Ficticia,micro,conectividad_mixta,LMS_SiMS,media,baja,baja,colaboracion_institucional
+FU35-0284,Instituto terciario,Sierra Ficticia,pequena,fibra_disponible,LMS_SiMS,baja,media,alta,gestion_espacios
+FU35-0285,Instituto terciario,Ciudad Central Ficticia,mediana,conectividad_mixta,correo_hoja_calculo,media,baja,baja,gestion_espacios
+FU35-0286,Instituto terciario,Valle Ficticio,pequena,fibra_disponible,sistemas_heterogeneos,baja,media,media,accesibilidad_contenido
+FU35-0287,Instituto terciario,Valle Ficticio,micro,banda_ancha_variable,ERP_APIs,baja,baja,media,laboratorios_remotos
+FU35-0288,Instituto terciario,Region Austral Ficticia,grande,fibra_disponible,correo_hoja_calculo,alta,alta,media,gestion_espacios
+FU35-0289,Instituto terciario,Sierra Ficticia,grande,movil_predominante,ERP_APIs,media,alta,alta,colaboracion_institucional
+FU35-0290,Instituto terciario,Costa Ficticia,mediana,movil_predominante,correo_hoja_calculo,baja,alta,media,laboratorios_remotos
+FU35-0291,Instituto terciario,Ciudad Central Ficticia,pequena,banda_ancha_variable,LMS_SiMS,media,baja,baja,laboratorios_remotos
+FU35-0292,Instituto terciario,Region Austral Ficticia,pequena,banda_ancha_variable,correo_hoja_calculo,media,alta,alta,laboratorios_remotos
+FU35-0293,Instituto terciario,Costa Ficticia,mediana,banda_ancha_variable,ERP_APIs,baja,alta,media,seguimiento_tutorias
+FU35-0294,Instituto terciario,Valle Ficticio,pequena,movil_predominante,LMS_SiMS,alta,alta,alta,gestion_espacios
+FU35-0295,Instituto terciario,Sierra Ficticia,micro,conectividad_mixta,sistemas_heterogeneos,media,media,alta,colaboracion_institucional
+FU35-0296,Instituto terciario,Region Austral Ficticia,micro,movil_predominante,sistemas_heterogeneos,alta,media,baja,credenciales_competencias
+FU35-0297,Instituto terciario,Valle Ficticio,mediana,fibra_disponible,sistemas_heterogeneos,alta,media,baja,colaboracion_institucional
+FU35-0298,Instituto terciario,Costa Ficticia,pequena,fibra_disponible,sistemas_heterogeneos,media,media,baja,integracion_identidad
+FU35-0299,Instituto terciario,Costa Ficticia,pequena,banda_ancha_variable,LMS_SiMS,baja,media,baja,integracion_identidad
+FU35-0300,Instituto terciario,Region Austral Ficticia,micro,movil_predominante,correo_hoja_calculo,media,alta,media,gestion_espacios
+FU35-0301,Instituto terciario,Ciudad Central Ficticia,micro,fibra_disponible,correo_hoja_calculo,media,alta,media,laboratorios_remotos
+FU35-0302,Instituto terciario,Region Austral Ficticia,mediana,fibra_disponible,sistemas_heterogeneos,alta,baja,baja,laboratorios_remotos
+FU35-0303,Instituto terciario,Valle Ficticio,pequena,banda_ancha_variable,correo_hoja_calculo,alta,media,alta,accesibilidad_contenido
+FU35-0304,Instituto terciario,Region Austral Ficticia,grande,banda_ancha_variable,correo_hoja_calculo,alta,baja,baja,integracion_identidad
+FU35-0305,Instituto terciario,Ciudad Central Ficticia,micro,fibra_disponible,LMS_SiMS,baja,media,baja,seguimiento_tutorias
+FU35-0306,Instituto terciario,Region Austral Ficticia,mediana,fibra_disponible,LMS_CSV,media,media,media,credenciales_competencias
+FU35-0307,Instituto terciario,Region Austral Ficticia,grande,banda_ancha_variable,sistemas_heterogeneos,media,baja,baja,integracion_identidad
+FU35-0308,Instituto terciario,Valle Ficticio,pequena,movil_predominante,sistemas_heterogeneos,media,alta,baja,integracion_identidad
+FU35-0309,Instituto terciario,Sierra Ficticia,mediana,banda_ancha_variable,LMS_CSV,media,alta,baja,accesibilidad_contenido
+FU35-0310,Instituto terciario,Region Austral Ficticia,mediana,conectividad_mixta,LMS_SiMS,alta,alta,alta,laboratorios_remotos
+FU35-0311,Instituto terciario,Sierra Ficticia,mediana,movil_predominante,LMS_CSV,media,baja,media,colaboracion_institucional
+FU35-0312,Instituto terciario,Valle Ficticio,pequena,movil_predominante,correo_hoja_calculo,media,baja,alta,gestion_espacios
+FU35-0313,Instituto terciario,Valle Ficticio,micro,conectividad_mixta,LMS_CSV,baja,alta,media,accesibilidad_contenido
+FU35-0314,Instituto terciario,Region Austral Ficticia,micro,movil_predominante,correo_hoja_calculo,baja,baja,media,gestion_espacios
+FU35-0315,Instituto terciario,Valle Ficticio,pequena,banda_ancha_variable,LMS_SiMS,media,alta,media,laboratorios_remotos
+FU35-0316,Instituto terciario,Region Austral Ficticia,mediana,fibra_disponible,LMS_CSV,baja,alta,alta,credenciales_competencias
+FU35-0317,Instituto terciario,Ciudad Central Ficticia,grande,conectividad_mixta,correo_hoja_calculo,media,alta,media,gestion_espacios
+FU35-0318,Instituto terciario,Ciudad Central Ficticia,pequena,conectividad_mixta,LMS_SiMS,media,media,media,laboratorios_remotos
+FU35-0319,Instituto terciario,Valle Ficticio,mediana,movil_predominante,LMS_CSV,baja,baja,media,seguimiento_tutorias
+FU35-0320,Instituto terciario,Valle Ficticio,pequena,movil_predominante,LMS_SiMS,media,media,media,colaboracion_institucional
+FU35-0321,Instituto terciario,Ciudad Central Ficticia,grande,movil_predominante,ERP_APIs,alta,baja,alta,credenciales_competencias
+FU35-0322,Instituto terciario,Sierra Ficticia,mediana,conectividad_mixta,LMS_SiMS,baja,media,media,laboratorios_remotos
+FU35-0323,Instituto terciario,Sierra Ficticia,mediana,movil_predominante,LMS_CSV,baja,alta,baja,seguimiento_tutorias
+FU35-0324,Instituto terciario,Valle Ficticio,micro,banda_ancha_variable,sistemas_heterogeneos,baja,baja,media,seguimiento_tutorias
+FU35-0325,Instituto terciario,Ciudad Central Ficticia,micro,conectividad_mixta,sistemas_heterogeneos,baja,media,baja,credenciales_competencias
+FU35-0326,Instituto terciario,Region Austral Ficticia,grande,movil_predominante,LMS_CSV,baja,alta,alta,credenciales_competencias
+FU35-0327,Instituto terciario,Sierra Ficticia,pequena,banda_ancha_variable,correo_hoja_calculo,media,alta,media,accesibilidad_contenido
+FU35-0328,Instituto terciario,Ciudad Central Ficticia,micro,fibra_disponible,LMS_CSV,alta,baja,baja,integracion_identidad
+FU35-0329,Instituto terciario,Ciudad Central Ficticia,micro,conectividad_mixta,correo_hoja_calculo,alta,media,alta,integracion_identidad
+FU35-0330,Instituto terciario,Region Austral Ficticia,micro,conectividad_mixta,sistemas_heterogeneos,baja,media,baja,integracion_identidad
+FU35-0331,Instituto terciario,Region Austral Ficticia,micro,fibra_disponible,ERP_APIs,media,baja,alta,credenciales_competencias
+FU35-0332,Instituto terciario,Valle Ficticio,micro,movil_predominante,LMS_CSV,media,baja,media,credenciales_competencias
+FU35-0333,Instituto terciario,Ciudad Central Ficticia,pequena,fibra_disponible,sistemas_heterogeneos,media,media,media,integracion_identidad
+FU35-0334,Instituto terciario,Region Austral Ficticia,pequena,fibra_disponible,LMS_SiMS,alta,media,media,credenciales_competencias
+FU35-0335,Instituto terciario,Ciudad Central Ficticia,grande,fibra_disponible,ERP_APIs,media,media,alta,accesibilidad_contenido
+FU35-0336,Instituto terciario,Sierra Ficticia,mediana,movil_predominante,correo_hoja_calculo,alta,media,baja,accesibilidad_contenido
+FU35-0337,Instituto terciario,Region Austral Ficticia,grande,movil_predominante,LMS_SiMS,baja,alta,baja,seguimiento_tutorias
+FU35-0338,Instituto terciario,Costa Ficticia,grande,movil_predominante,ERP_APIs,baja,alta,alta,credenciales_competencias
+FU35-0339,Instituto terciario,Ciudad Central Ficticia,micro,banda_ancha_variable,LMS_SiMS,baja,media,alta,integracion_identidad
+FU35-0340,Instituto terciario,Region Austral Ficticia,pequena,fibra_disponible,correo_hoja_calculo,baja,media,alta,credenciales_competencias
+FU35-0341,Empleador educativo,Valle Ficticio,pequena,conectividad_mixta,correo_hoja_calculo,media,baja,alta,accesibilidad_contenido
+FU35-0342,Empleador educativo,Ciudad Central Ficticia,micro,fibra_disponible,LMS_SiMS,baja,media,media,colaboracion_institucional
+FU35-0343,Empleador educativo,Region Austral Ficticia,micro,banda_ancha_variable,ERP_APIs,media,media,alta,credenciales_competencias
+FU35-0344,Empleador educativo,Valle Ficticio,mediana,movil_predominante,LMS_CSV,alta,media,baja,laboratorios_remotos
+FU35-0345,Empleador educativo,Region Austral Ficticia,micro,banda_ancha_variable,sistemas_heterogeneos,baja,alta,media,accesibilidad_contenido
+FU35-0346,Empleador educativo,Sierra Ficticia,pequena,conectividad_mixta,LMS_CSV,alta,baja,media,colaboracion_institucional
+FU35-0347,Empleador educativo,Ciudad Central Ficticia,mediana,movil_predominante,LMS_SiMS,baja,alta,alta,seguimiento_tutorias
+FU35-0348,Empleador educativo,Region Austral Ficticia,micro,fibra_disponible,ERP_APIs,media,baja,alta,credenciales_competencias
+FU35-0349,Empleador educativo,Sierra Ficticia,grande,banda_ancha_variable,LMS_SiMS,media,alta,baja,seguimiento_tutorias
+FU35-0350,Empleador educativo,Region Austral Ficticia,pequena,banda_ancha_variable,LMS_SiMS,alta,media,media,colaboracion_institucional
+FU35-0351,Empleador educativo,Valle Ficticio,mediana,movil_predominante,sistemas_heterogeneos,alta,alta,baja,gestion_espacios
+FU35-0352,Empleador educativo,Costa Ficticia,micro,banda_ancha_variable,sistemas_heterogeneos,baja,alta,media,seguimiento_tutorias
+FU35-0353,Empleador educativo,Ciudad Central Ficticia,mediana,banda_ancha_variable,LMS_CSV,media,baja,alta,integracion_identidad
+FU35-0354,Empleador educativo,Costa Ficticia,mediana,fibra_disponible,LMS_CSV,baja,baja,media,colaboracion_institucional
+FU35-0355,Empleador educativo,Ciudad Central Ficticia,pequena,movil_predominante,ERP_APIs,media,alta,baja,credenciales_competencias
+FU35-0356,Empleador educativo,Sierra Ficticia,micro,conectividad_mixta,ERP_APIs,alta,alta,baja,credenciales_competencias
+FU35-0357,Empleador educativo,Valle Ficticio,mediana,fibra_disponible,LMS_CSV,alta,media,alta,gestion_espacios
+FU35-0358,Empleador educativo,Sierra Ficticia,micro,banda_ancha_variable,LMS_CSV,baja,baja,media,credenciales_competencias
+FU35-0359,Empleador educativo,Ciudad Central Ficticia,micro,conectividad_mixta,LMS_CSV,alta,alta,media,colaboracion_institucional
+FU35-0360,Empleador educativo,Valle Ficticio,mediana,conectividad_mixta,correo_hoja_calculo,media,media,media,credenciales_competencias
+FU35-0361,Empleador educativo,Region Austral Ficticia,pequena,banda_ancha_variable,LMS_SiMS,baja,alta,baja,laboratorios_remotos
+FU35-0362,Empleador educativo,Sierra Ficticia,pequena,conectividad_mixta,LMS_CSV,baja,alta,baja,credenciales_competencias
+FU35-0363,Empleador educativo,Valle Ficticio,micro,movil_predominante,ERP_APIs,baja,alta,baja,credenciales_competencias
+FU35-0364,Empleador educativo,Costa Ficticia,micro,movil_predominante,LMS_SiMS,alta,alta,media,gestion_espacios
+FU35-0365,Empleador educativo,Sierra Ficticia,pequena,movil_predominante,correo_hoja_calculo,baja,baja,media,gestion_espacios
+FU35-0366,Empleador educativo,Valle Ficticio,grande,conectividad_mixta,correo_hoja_calculo,alta,alta,baja,integracion_identidad
+FU35-0367,Empleador educativo,Sierra Ficticia,mediana,movil_predominante,ERP_APIs,baja,media,baja,gestion_espacios
+FU35-0368,Empleador educativo,Valle Ficticio,pequena,banda_ancha_variable,LMS_CSV,media,alta,baja,gestion_espacios
+FU35-0369,Empleador educativo,Region Austral Ficticia,pequena,conectividad_mixta,ERP_APIs,baja,alta,baja,credenciales_competencias
+FU35-0370,Empleador educativo,Ciudad Central Ficticia,micro,movil_predominante,LMS_CSV,baja,media,alta,credenciales_competencias
+FU35-0371,Empleador educativo,Sierra Ficticia,pequena,conectividad_mixta,LMS_SiMS,baja,alta,media,accesibilidad_contenido
+FU35-0372,Empleador educativo,Costa Ficticia,pequena,fibra_disponible,LMS_SiMS,alta,baja,alta,gestion_espacios
+FU35-0373,Empleador educativo,Region Austral Ficticia,pequena,movil_predominante,correo_hoja_calculo,alta,media,alta,integracion_identidad
+FU35-0374,Empleador educativo,Costa Ficticia,mediana,fibra_disponible,LMS_CSV,baja,alta,baja,seguimiento_tutorias
+FU35-0375,Empleador educativo,Ciudad Central Ficticia,mediana,banda_ancha_variable,sistemas_heterogeneos,baja,media,alta,accesibilidad_contenido
+FU35-0376,Empleador educativo,Ciudad Central Ficticia,pequena,movil_predominante,sistemas_heterogeneos,alta,alta,media,colaboracion_institucional
+FU35-0377,Empleador educativo,Ciudad Central Ficticia,pequena,banda_ancha_variable,correo_hoja_calculo,alta,media,baja,integracion_identidad
+FU35-0378,Empleador educativo,Ciudad Central Ficticia,pequena,banda_ancha_variable,LMS_SiMS,media,baja,alta,gestion_espacios
+FU35-0379,Empleador educativo,Costa Ficticia,mediana,conectividad_mixta,LMS_SiMS,media,alta,alta,laboratorios_remotos
+FU35-0380,Empleador educativo,Costa Ficticia,pequena,movil_predominante,ERP_APIs,alta,alta,baja,laboratorios_remotos
+FU35-0381,Empleador educativo,Ciudad Central Ficticia,mediana,banda_ancha_variable,LMS_CSV,baja,media,alta,credenciales_competencias
+FU35-0382,Empleador educativo,Ciudad Central Ficticia,mediana,fibra_disponible,sistemas_heterogeneos,baja,media,baja,integracion_identidad
+FU35-0383,Empleador educativo,Region Austral Ficticia,micro,banda_ancha_variable,LMS_CSV,alta,baja,alta,credenciales_competencias
+FU35-0384,Empleador educativo,Costa Ficticia,micro,conectividad_mixta,correo_hoja_calculo,alta,media,alta,credenciales_competencias
+FU35-0385,Empleador educativo,Costa Ficticia,micro,conectividad_mixta,correo_hoja_calculo,alta,alta,media,gestion_espacios
+FU35-0386,Empleador educativo,Valle Ficticio,mediana,banda_ancha_variable,ERP_APIs,media,media,media,credenciales_competencias
+FU35-0387,Empleador educativo,Costa Ficticia,mediana,movil_predominante,sistemas_heterogeneos,alta,alta,alta,gestion_espacios
+FU35-0388,Empleador educativo,Sierra Ficticia,micro,banda_ancha_variable,sistemas_heterogeneos,media,baja,media,colaboracion_institucional
+FU35-0389,Empleador educativo,Costa Ficticia,micro,banda_ancha_variable,LMS_SiMS,alta,baja,media,integracion_identidad
+FU35-0390,Empleador educativo,Sierra Ficticia,mediana,banda_ancha_variable,sistemas_heterogeneos,media,alta,baja,gestion_espacios
+FU35-0391,Empleador educativo,Valle Ficticio,micro,conectividad_mixta,ERP_APIs,alta,alta,baja,gestion_espacios
+FU35-0392,Empleador educativo,Valle Ficticio,micro,conectividad_mixta,sistemas_heterogeneos,media,alta,media,seguimiento_tutorias
+FU35-0393,Empleador educativo,Ciudad Central Ficticia,mediana,fibra_disponible,LMS_CSV,alta,baja,media,accesibilidad_contenido
+FU35-0394,Empleador educativo,Region Austral Ficticia,mediana,conectividad_mixta,correo_hoja_calculo,alta,baja,media,gestion_espacios
+FU35-0395,Empleador educativo,Ciudad Central Ficticia,mediana,movil_predominante,ERP_APIs,alta,alta,media,accesibilidad_contenido
+FU35-0396,Empleador educativo,Costa Ficticia,pequena,banda_ancha_variable,ERP_APIs,baja,media,baja,accesibilidad_contenido
+FU35-0397,Empleador educativo,Ciudad Central Ficticia,pequena,conectividad_mixta,LMS_CSV,baja,baja,alta,laboratorios_remotos
+FU35-0398,Empleador educativo,Valle Ficticio,grande,banda_ancha_variable,sistemas_heterogeneos,baja,baja,baja,accesibilidad_contenido
+FU35-0399,Empleador educativo,Ciudad Central Ficticia,micro,movil_predominante,LMS_SiMS,alta,alta,alta,credenciales_competencias
+FU35-0400,Empleador educativo,Region Austral Ficticia,micro,fibra_disponible,LMS_SiMS,media,media,media,seguimiento_tutorias
+FU35-0401,Empleador educativo,Costa Ficticia,mediana,conectividad_mixta,sistemas_heterogeneos,baja,baja,media,accesibilidad_contenido
+FU35-0402,Empleador educativo,Ciudad Central Ficticia,pequena,conectividad_mixta,sistemas_heterogeneos,baja,baja,baja,colaboracion_institucional
+FU35-0403,Empleador educativo,Sierra Ficticia,grande,conectividad_mixta,LMS_SiMS,alta,alta,media,integracion_identidad
+FU35-0404,Empleador educativo,Region Austral Ficticia,grande,conectividad_mixta,sistemas_heterogeneos,media,alta,baja,seguimiento_tutorias
+FU35-0405,Empleador educativo,Ciudad Central Ficticia,mediana,banda_ancha_variable,ERP_APIs,alta,baja,media,laboratorios_remotos
+FU35-0406,Empleador educativo,Ciudad Central Ficticia,micro,movil_predominante,sistemas_heterogeneos,alta,alta,media,laboratorios_remotos
+FU35-0407,Empleador educativo,Valle Ficticio,mediana,banda_ancha_variable,sistemas_heterogeneos,alta,alta,baja,seguimiento_tutorias
+FU35-0408,Empleador educativo,Sierra Ficticia,micro,conectividad_mixta,correo_hoja_calculo,baja,baja,baja,gestion_espacios
+FU35-0409,Empleador educativo,Region Austral Ficticia,mediana,banda_ancha_variable,correo_hoja_calculo,alta,media,baja,seguimiento_tutorias
+FU35-0410,Empleador educativo,Ciudad Central Ficticia,micro,fibra_disponible,sistemas_heterogeneos,baja,baja,alta,laboratorios_remotos
+FU35-0411,Empleador educativo,Valle Ficticio,mediana,banda_ancha_variable,correo_hoja_calculo,baja,baja,media,laboratorios_remotos
+FU35-0412,Empleador educativo,Region Austral Ficticia,grande,fibra_disponible,LMS_CSV,baja,alta,baja,gestion_espacios
+FU35-0413,Empleador educativo,Costa Ficticia,mediana,fibra_disponible,ERP_APIs,media,baja,baja,accesibilidad_contenido
+FU35-0414,Empleador educativo,Valle Ficticio,micro,fibra_disponible,ERP_APIs,baja,alta,baja,credenciales_competencias
+FU35-0415,Empleador educativo,Region Austral Ficticia,pequena,fibra_disponible,ERP_APIs,baja,baja,baja,laboratorios_remotos
+FU35-0416,Empleador educativo,Valle Ficticio,pequena,fibra_disponible,LMS_SiMS,baja,alta,alta,colaboracion_institucional
+FU35-0417,Empleador educativo,Region Austral Ficticia,mediana,movil_predominante,LMS_SiMS,media,baja,baja,credenciales_competencias
+FU35-0418,Empleador educativo,Sierra Ficticia,mediana,conectividad_mixta,ERP_APIs,media,alta,alta,accesibilidad_contenido
+FU35-0419,Empleador educativo,Ciudad Central Ficticia,mediana,banda_ancha_variable,LMS_SiMS,baja,alta,baja,gestion_espacios
+FU35-0420,Empleador educativo,Sierra Ficticia,pequena,banda_ancha_variable,ERP_APIs,media,alta,media,seguimiento_tutorias
+FU35-0421,Empleador educativo,Costa Ficticia,mediana,banda_ancha_variable,LMS_SiMS,alta,baja,media,gestion_espacios
+FU35-0422,Empleador educativo,Region Austral Ficticia,mediana,conectividad_mixta,LMS_SiMS,baja,baja,media,gestion_espacios
+FU35-0423,Empleador educativo,Sierra Ficticia,pequena,fibra_disponible,sistemas_heterogeneos,media,alta,media,colaboracion_institucional
+FU35-0424,Empleador educativo,Costa Ficticia,pequena,banda_ancha_variable,sistemas_heterogeneos,alta,media,media,integracion_identidad
+FU35-0425,Empleador educativo,Ciudad Central Ficticia,grande,conectividad_mixta,LMS_SiMS,alta,media,alta,integracion_identidad
+FU35-0426,Empleador educativo,Sierra Ficticia,grande,banda_ancha_variable,sistemas_heterogeneos,baja,media,alta,gestion_espacios
+FU35-0427,Empleador educativo,Ciudad Central Ficticia,pequena,movil_predominante,LMS_SiMS,alta,media,baja,accesibilidad_contenido
+FU35-0428,Empleador educativo,Region Austral Ficticia,micro,movil_predominante,correo_hoja_calculo,alta,alta,media,accesibilidad_contenido
+FU35-0429,Empleador educativo,Valle Ficticio,micro,fibra_disponible,ERP_APIs,baja,baja,baja,seguimiento_tutorias
+FU35-0430,Empleador educativo,Sierra Ficticia,micro,movil_predominante,LMS_CSV,baja,alta,media,colaboracion_institucional
+FU35-0431,Empleador educativo,Region Austral Ficticia,mediana,banda_ancha_variable,LMS_CSV,media,alta,baja,accesibilidad_contenido
+FU35-0432,Empleador educativo,Region Austral Ficticia,micro,conectividad_mixta,ERP_APIs,alta,baja,baja,laboratorios_remotos
+FU35-0433,Empleador educativo,Valle Ficticio,pequena,banda_ancha_variable,sistemas_heterogeneos,baja,baja,media,credenciales_competencias
+FU35-0434,Empleador educativo,Region Austral Ficticia,pequena,fibra_disponible,LMS_SiMS,baja,alta,baja,colaboracion_institucional
+FU35-0435,Empleador educativo,Region Austral Ficticia,pequena,banda_ancha_variable,LMS_CSV,alta,baja,media,colaboracion_institucional
+FU35-0436,Empleador educativo,Costa Ficticia,mediana,fibra_disponible,ERP_APIs,media,alta,alta,gestion_espacios
+FU35-0437,Empleador educativo,Ciudad Central Ficticia,mediana,banda_ancha_variable,sistemas_heterogeneos,alta,media,baja,colaboracion_institucional
+FU35-0438,Empleador educativo,Valle Ficticio,pequena,movil_predominante,sistemas_heterogeneos,baja,alta,baja,seguimiento_tutorias
+FU35-0439,Empleador educativo,Valle Ficticio,mediana,movil_predominante,correo_hoja_calculo,baja,alta,baja,gestion_espacios
+FU35-0440,Empleador educativo,Ciudad Central Ficticia,mediana,movil_predominante,LMS_CSV,media,media,media,laboratorios_remotos
+FU35-0441,Empleador educativo,Valle Ficticio,mediana,fibra_disponible,correo_hoja_calculo,baja,media,alta,accesibilidad_contenido
+FU35-0442,Empleador educativo,Region Austral Ficticia,pequena,fibra_disponible,ERP_APIs,alta,media,baja,accesibilidad_contenido
+FU35-0443,Empleador educativo,Region Austral Ficticia,pequena,movil_predominante,ERP_APIs,alta,baja,alta,laboratorios_remotos
+FU35-0444,Empleador educativo,Ciudad Central Ficticia,pequena,fibra_disponible,LMS_SiMS,alta,baja,alta,laboratorios_remotos
+FU35-0445,Empleador educativo,Valle Ficticio,pequena,banda_ancha_variable,ERP_APIs,baja,baja,media,credenciales_competencias
+FU35-0446,Empleador educativo,Costa Ficticia,micro,movil_predominante,LMS_SiMS,baja,media,alta,gestion_espacios
+FU35-0447,Empleador educativo,Costa Ficticia,pequena,movil_predominante,LMS_CSV,baja,media,baja,gestion_espacios
+FU35-0448,Empleador educativo,Region Austral Ficticia,pequena,fibra_disponible,correo_hoja_calculo,media,baja,baja,accesibilidad_contenido
+FU35-0449,Empleador educativo,Valle Ficticio,pequena,movil_predominante,LMS_SiMS,baja,baja,baja,accesibilidad_contenido
+FU35-0450,Empleador educativo,Region Austral Ficticia,mediana,conectividad_mixta,LMS_SiMS,baja,baja,media,colaboracion_institucional
+FU35-0451,Empleador educativo,Costa Ficticia,micro,conectividad_mixta,sistemas_heterogeneos,media,baja,baja,colaboracion_institucional
+FU35-0452,Empleador educativo,Valle Ficticio,micro,movil_predominante,correo_hoja_calculo,alta,alta,alta,credenciales_competencias
+FU35-0453,Empleador educativo,Valle Ficticio,mediana,movil_predominante,correo_hoja_calculo,alta,media,baja,seguimiento_tutorias
+FU35-0454,Empleador educativo,Sierra Ficticia,pequena,banda_ancha_variable,sistemas_heterogeneos,media,media,baja,integracion_identidad
+FU35-0455,Empleador educativo,Sierra Ficticia,grande,fibra_disponible,correo_hoja_calculo,media,baja,alta,credenciales_competencias
+FU35-0456,Empleador educativo,Valle Ficticio,pequena,banda_ancha_variable,LMS_SiMS,media,alta,alta,colaboracion_institucional
+FU35-0457,Empleador educativo,Ciudad Central Ficticia,pequena,banda_ancha_variable,correo_hoja_calculo,media,media,baja,laboratorios_remotos
+FU35-0458,Empleador educativo,Sierra Ficticia,mediana,conectividad_mixta,LMS_SiMS,alta,alta,baja,seguimiento_tutorias
+FU35-0459,Empleador educativo,Region Austral Ficticia,micro,movil_predominante,LMS_CSV,alta,baja,media,seguimiento_tutorias
+FU35-0460,Empleador educativo,Costa Ficticia,pequena,movil_predominante,sistemas_heterogeneos,media,alta,media,accesibilidad_contenido
+FU35-0461,Empleador educativo,Valle Ficticio,grande,movil_predominante,LMS_CSV,alta,alta,alta,gestion_espacios
+FU35-0462,Empleador educativo,Ciudad Central Ficticia,pequena,movil_predominante,sistemas_heterogeneos,baja,baja,baja,laboratorios_remotos
+FU35-0463,Empleador educativo,Costa Ficticia,mediana,conectividad_mixta,correo_hoja_calculo,alta,baja,baja,colaboracion_institucional
+FU35-0464,Empleador educativo,Valle Ficticio,pequena,fibra_disponible,sistemas_heterogeneos,media,baja,media,laboratorios_remotos
+FU35-0465,Empleador educativo,Costa Ficticia,pequena,conectividad_mixta,LMS_SiMS,baja,alta,media,integracion_identidad
+FU35-0466,Empleador educativo,Ciudad Central Ficticia,mediana,conectividad_mixta,correo_hoja_calculo,baja,alta,baja,accesibilidad_contenido
+FU35-0467,Empleador educativo,Ciudad Central Ficticia,mediana,banda_ancha_variable,LMS_CSV,media,media,baja,gestion_espacios
+FU35-0468,Empleador educativo,Ciudad Central Ficticia,mediana,fibra_disponible,LMS_SiMS,baja,alta,baja,laboratorios_remotos
+FU35-0469,Empleador educativo,Ciudad Central Ficticia,mediana,conectividad_mixta,sistemas_heterogeneos,alta,media,baja,gestion_espacios
+FU35-0470,Empleador educativo,Sierra Ficticia,pequena,conectividad_mixta,sistemas_heterogeneos,alta,baja,media,colaboracion_institucional
+FU35-0471,Proveedor EdTech,Valle Ficticio,mediana,banda_ancha_variable,sistemas_heterogeneos,baja,media,alta,colaboracion_institucional
+FU35-0472,Proveedor EdTech,Region Austral Ficticia,pequena,conectividad_mixta,sistemas_heterogeneos,alta,baja,baja,laboratorios_remotos
+FU35-0473,Proveedor EdTech,Costa Ficticia,pequena,movil_predominante,LMS_CSV,media,media,baja,credenciales_competencias
+FU35-0474,Proveedor EdTech,Costa Ficticia,mediana,fibra_disponible,LMS_SiMS,media,alta,baja,seguimiento_tutorias
+FU35-0475,Proveedor EdTech,Ciudad Central Ficticia,micro,conectividad_mixta,correo_hoja_calculo,alta,alta,baja,gestion_espacios
+FU35-0476,Proveedor EdTech,Valle Ficticio,mediana,fibra_disponible,sistemas_heterogeneos,alta,media,baja,gestion_espacios
+FU35-0477,Proveedor EdTech,Valle Ficticio,micro,conectividad_mixta,LMS_SiMS,alta,media,media,gestion_espacios
+FU35-0478,Proveedor EdTech,Valle Ficticio,micro,conectividad_mixta,LMS_SiMS,baja,alta,baja,accesibilidad_contenido
+FU35-0479,Proveedor EdTech,Sierra Ficticia,mediana,banda_ancha_variable,correo_hoja_calculo,baja,baja,baja,credenciales_competencias
+FU35-0480,Proveedor EdTech,Region Austral Ficticia,micro,fibra_disponible,LMS_SiMS,baja,baja,media,laboratorios_remotos
+FU35-0481,Proveedor EdTech,Valle Ficticio,grande,fibra_disponible,LMS_CSV,alta,alta,alta,seguimiento_tutorias
+FU35-0482,Proveedor EdTech,Region Austral Ficticia,mediana,banda_ancha_variable,LMS_SiMS,baja,baja,alta,integracion_identidad
+FU35-0483,Proveedor EdTech,Region Austral Ficticia,pequena,banda_ancha_variable,sistemas_heterogeneos,alta,media,alta,credenciales_competencias
+FU35-0484,Proveedor EdTech,Region Austral Ficticia,pequena,movil_predominante,LMS_SiMS,media,baja,alta,gestion_espacios
+FU35-0485,Proveedor EdTech,Sierra Ficticia,mediana,conectividad_mixta,correo_hoja_calculo,media,media,alta,gestion_espacios
+FU35-0486,Proveedor EdTech,Costa Ficticia,pequena,conectividad_mixta,LMS_CSV,alta,media,media,laboratorios_remotos
+FU35-0487,Proveedor EdTech,Ciudad Central Ficticia,pequena,movil_predominante,LMS_CSV,alta,media,baja,credenciales_competencias
+FU35-0488,Proveedor EdTech,Valle Ficticio,micro,movil_predominante,LMS_SiMS,media,baja,baja,gestion_espacios
+FU35-0489,Proveedor EdTech,Valle Ficticio,grande,fibra_disponible,correo_hoja_calculo,alta,media,baja,accesibilidad_contenido
+FU35-0490,Proveedor EdTech,Region Austral Ficticia,micro,fibra_disponible,LMS_CSV,media,alta,alta,gestion_espacios
+FU35-0491,Proveedor EdTech,Costa Ficticia,grande,fibra_disponible,LMS_SiMS,alta,baja,baja,accesibilidad_contenido
+FU35-0492,Proveedor EdTech,Sierra Ficticia,pequena,conectividad_mixta,sistemas_heterogeneos,baja,media,baja,integracion_identidad
+FU35-0493,Proveedor EdTech,Ciudad Central Ficticia,pequena,conectividad_mixta,LMS_SiMS,alta,media,baja,credenciales_competencias
+FU35-0494,Proveedor EdTech,Ciudad Central Ficticia,micro,conectividad_mixta,sistemas_heterogeneos,baja,alta,alta,seguimiento_tutorias
+FU35-0495,Proveedor EdTech,Costa Ficticia,grande,conectividad_mixta,LMS_CSV,alta,media,baja,integracion_identidad
+FU35-0496,Proveedor EdTech,Costa Ficticia,mediana,movil_predominante,sistemas_heterogeneos,media,baja,baja,laboratorios_remotos
+FU35-0497,Proveedor EdTech,Sierra Ficticia,pequena,fibra_disponible,LMS_CSV,baja,alta,media,credenciales_competencias
+FU35-0498,Proveedor EdTech,Region Austral Ficticia,mediana,movil_predominante,LMS_SiMS,baja,media,media,seguimiento_tutorias
+FU35-0499,Proveedor EdTech,Costa Ficticia,mediana,movil_predominante,correo_hoja_calculo,media,media,baja,credenciales_competencias
+FU35-0500,Proveedor EdTech,Ciudad Central Ficticia,micro,fibra_disponible,ERP_APIs,baja,baja,alta,integracion_identidad
+FU35-0501,Proveedor EdTech,Sierra Ficticia,micro,fibra_disponible,LMS_CSV,media,baja,alta,integracion_identidad
+FU35-0502,Proveedor EdTech,Costa Ficticia,mediana,banda_ancha_variable,correo_hoja_calculo,alta,media,media,colaboracion_institucional
+FU35-0503,Proveedor EdTech,Sierra Ficticia,mediana,conectividad_mixta,correo_hoja_calculo,alta,baja,baja,accesibilidad_contenido
+FU35-0504,Proveedor EdTech,Region Austral Ficticia,grande,movil_predominante,LMS_SiMS,media,media,media,colaboracion_institucional
+FU35-0505,Proveedor EdTech,Sierra Ficticia,mediana,movil_predominante,LMS_CSV,baja,baja,baja,colaboracion_institucional
+FU35-0506,Proveedor EdTech,Ciudad Central Ficticia,mediana,banda_ancha_variable,LMS_CSV,media,baja,alta,gestion_espacios
+FU35-0507,Proveedor EdTech,Region Austral Ficticia,grande,fibra_disponible,ERP_APIs,alta,baja,baja,colaboracion_institucional
+FU35-0508,Proveedor EdTech,Region Austral Ficticia,grande,conectividad_mixta,ERP_APIs,media,media,baja,colaboracion_institucional
+FU35-0509,Proveedor EdTech,Ciudad Central Ficticia,pequena,banda_ancha_variable,LMS_CSV,baja,alta,media,seguimiento_tutorias
+FU35-0510,Proveedor EdTech,Sierra Ficticia,micro,movil_predominante,correo_hoja_calculo,alta,media,alta,integracion_identidad
+FU35-0511,Proveedor EdTech,Valle Ficticio,micro,conectividad_mixta,correo_hoja_calculo,media,alta,media,credenciales_competencias
+FU35-0512,Proveedor EdTech,Valle Ficticio,mediana,conectividad_mixta,correo_hoja_calculo,media,alta,media,accesibilidad_contenido
+FU35-0513,Proveedor EdTech,Costa Ficticia,micro,banda_ancha_variable,correo_hoja_calculo,alta,media,baja,accesibilidad_contenido
+FU35-0514,Proveedor EdTech,Region Austral Ficticia,micro,banda_ancha_variable,LMS_CSV,baja,baja,alta,laboratorios_remotos
+FU35-0515,Proveedor EdTech,Costa Ficticia,mediana,fibra_disponible,LMS_CSV,media,alta,baja,colaboracion_institucional
+FU35-0516,Proveedor EdTech,Costa Ficticia,micro,conectividad_mixta,ERP_APIs,media,alta,baja,credenciales_competencias
+FU35-0517,Proveedor EdTech,Region Austral Ficticia,grande,conectividad_mixta,sistemas_heterogeneos,baja,alta,baja,colaboracion_institucional
+FU35-0518,Proveedor EdTech,Costa Ficticia,micro,fibra_disponible,LMS_CSV,baja,media,media,accesibilidad_contenido
+FU35-0519,Proveedor EdTech,Costa Ficticia,pequena,conectividad_mixta,sistemas_heterogeneos,media,baja,media,accesibilidad_contenido
+FU35-0520,Proveedor EdTech,Region Austral Ficticia,pequena,movil_predominante,sistemas_heterogeneos,media,alta,media,seguimiento_tutorias
+FU35-0521,Proveedor EdTech,Region Austral Ficticia,pequena,fibra_disponible,ERP_APIs,media,alta,media,accesibilidad_contenido
+FU35-0522,Proveedor EdTech,Costa Ficticia,pequena,fibra_disponible,ERP_APIs,baja,media,alta,laboratorios_remotos
+FU35-0523,Proveedor EdTech,Costa Ficticia,mediana,banda_ancha_variable,sistemas_heterogeneos,media,baja,baja,accesibilidad_contenido
+FU35-0524,Proveedor EdTech,Region Austral Ficticia,pequena,fibra_disponible,LMS_SiMS,alta,media,media,laboratorios_remotos
+FU35-0525,Proveedor EdTech,Sierra Ficticia,mediana,banda_ancha_variable,correo_hoja_calculo,baja,baja,alta,seguimiento_tutorias
+FU35-0526,Proveedor EdTech,Ciudad Central Ficticia,mediana,movil_predominante,correo_hoja_calculo,baja,baja,media,credenciales_competencias
+FU35-0527,Proveedor EdTech,Costa Ficticia,micro,fibra_disponible,ERP_APIs,media,alta,alta,credenciales_competencias
+FU35-0528,Proveedor EdTech,Valle Ficticio,micro,banda_ancha_variable,ERP_APIs,alta,baja,media,credenciales_competencias
+FU35-0529,Proveedor EdTech,Region Austral Ficticia,grande,banda_ancha_variable,correo_hoja_calculo,alta,media,alta,seguimiento_tutorias
+FU35-0530,Proveedor EdTech,Sierra Ficticia,grande,banda_ancha_variable,sistemas_heterogeneos,baja,alta,alta,seguimiento_tutorias
+FU35-0531,Proveedor EdTech,Ciudad Central Ficticia,pequena,banda_ancha_variable,LMS_CSV,alta,media,media,credenciales_competencias
+FU35-0532,Proveedor EdTech,Valle Ficticio,pequena,banda_ancha_variable,correo_hoja_calculo,alta,alta,alta,seguimiento_tutorias
+FU35-0533,Proveedor EdTech,Sierra Ficticia,pequena,banda_ancha_variable,sistemas_heterogeneos,baja,alta,alta,colaboracion_institucional
+FU35-0534,Proveedor EdTech,Costa Ficticia,mediana,fibra_disponible,LMS_SiMS,baja,media,alta,gestion_espacios
+FU35-0535,Proveedor EdTech,Sierra Ficticia,pequena,banda_ancha_variable,sistemas_heterogeneos,baja,baja,baja,integracion_identidad
+FU35-0536,Proveedor EdTech,Costa Ficticia,micro,movil_predominante,sistemas_heterogeneos,alta,media,baja,integracion_identidad
+FU35-0537,Proveedor EdTech,Region Austral Ficticia,grande,fibra_disponible,correo_hoja_calculo,baja,media,baja,laboratorios_remotos
+FU35-0538,Proveedor EdTech,Region Austral Ficticia,pequena,conectividad_mixta,sistemas_heterogeneos,alta,media,baja,seguimiento_tutorias
+FU35-0539,Proveedor EdTech,Ciudad Central Ficticia,mediana,banda_ancha_variable,LMS_CSV,alta,media,alta,laboratorios_remotos
+FU35-0540,Proveedor EdTech,Sierra Ficticia,micro,movil_predominante,ERP_APIs,media,alta,baja,gestion_espacios
+FU35-0541,Proveedor EdTech,Sierra Ficticia,grande,fibra_disponible,sistemas_heterogeneos,baja,media,media,accesibilidad_contenido
+FU35-0542,Proveedor EdTech,Valle Ficticio,micro,banda_ancha_variable,LMS_SiMS,baja,alta,media,seguimiento_tutorias
+FU35-0543,Proveedor EdTech,Costa Ficticia,pequena,movil_predominante,LMS_CSV,alta,alta,alta,seguimiento_tutorias
+FU35-0544,Proveedor EdTech,Costa Ficticia,pequena,conectividad_mixta,LMS_SiMS,media,baja,alta,accesibilidad_contenido
+FU35-0545,Proveedor EdTech,Ciudad Central Ficticia,micro,banda_ancha_variable,ERP_APIs,baja,media,alta,integracion_identidad
+FU35-0546,Proveedor EdTech,Valle Ficticio,micro,banda_ancha_variable,correo_hoja_calculo,alta,alta,media,credenciales_competencias
+FU35-0547,Proveedor EdTech,Sierra Ficticia,mediana,banda_ancha_variable,ERP_APIs,baja,media,alta,seguimiento_tutorias
+FU35-0548,Proveedor EdTech,Ciudad Central Ficticia,mediana,fibra_disponible,correo_hoja_calculo,media,media,alta,seguimiento_tutorias
+FU35-0549,Proveedor EdTech,Valle Ficticio,grande,conectividad_mixta,LMS_SiMS,media,baja,baja,integracion_identidad
+FU35-0550,Proveedor EdTech,Valle Ficticio,mediana,fibra_disponible,sistemas_heterogeneos,alta,media,media,seguimiento_tutorias
+FU35-0551,Proveedor EdTech,Valle Ficticio,grande,banda_ancha_variable,ERP_APIs,alta,alta,baja,accesibilidad_contenido
+FU35-0552,Proveedor EdTech,Valle Ficticio,micro,banda_ancha_variable,LMS_SiMS,media,alta,alta,integracion_identidad
+FU35-0553,Proveedor EdTech,Ciudad Central Ficticia,pequena,fibra_disponible,LMS_CSV,baja,alta,alta,colaboracion_institucional
+FU35-0554,Proveedor EdTech,Costa Ficticia,pequena,banda_ancha_variable,ERP_APIs,media,media,baja,seguimiento_tutorias
+FU35-0555,Proveedor EdTech,Ciudad Central Ficticia,micro,conectividad_mixta,LMS_CSV,media,media,alta,seguimiento_tutorias
+FU35-0556,Proveedor EdTech,Region Austral Ficticia,pequena,fibra_disponible,LMS_SiMS,alta,alta,baja,credenciales_competencias
+FU35-0557,Proveedor EdTech,Ciudad Central Ficticia,pequena,fibra_disponible,correo_hoja_calculo,alta,alta,alta,credenciales_competencias
+FU35-0558,Proveedor EdTech,Ciudad Central Ficticia,micro,movil_predominante,LMS_CSV,baja,media,alta,integracion_identidad
+FU35-0559,Proveedor EdTech,Region Austral Ficticia,mediana,banda_ancha_variable,LMS_CSV,media,baja,baja,seguimiento_tutorias
+FU35-0560,Proveedor EdTech,Costa Ficticia,pequena,conectividad_mixta,ERP_APIs,baja,alta,baja,accesibilidad_contenido
+FU35-0561,Organismo publico,Ciudad Central Ficticia,micro,conectividad_mixta,LMS_CSV,media,alta,alta,colaboracion_institucional
+FU35-0562,Organismo publico,Valle Ficticio,grande,fibra_disponible,ERP_APIs,alta,baja,media,integracion_identidad
+FU35-0563,Organismo publico,Region Austral Ficticia,mediana,banda_ancha_variable,LMS_SiMS,alta,baja,baja,seguimiento_tutorias
+FU35-0564,Organismo publico,Region Austral Ficticia,pequena,movil_predominante,ERP_APIs,alta,media,baja,colaboracion_institucional
+FU35-0565,Organismo publico,Valle Ficticio,micro,movil_predominante,ERP_APIs,media,media,alta,laboratorios_remotos
+FU35-0566,Organismo publico,Region Austral Ficticia,micro,conectividad_mixta,LMS_SiMS,media,alta,baja,gestion_espacios
+FU35-0567,Organismo publico,Ciudad Central Ficticia,mediana,fibra_disponible,sistemas_heterogeneos,alta,alta,baja,laboratorios_remotos
+FU35-0568,Organismo publico,Valle Ficticio,grande,movil_predominante,LMS_CSV,media,media,media,accesibilidad_contenido
+FU35-0569,Organismo publico,Region Austral Ficticia,micro,fibra_disponible,LMS_CSV,media,media,alta,credenciales_competencias
+FU35-0570,Organismo publico,Ciudad Central Ficticia,pequena,banda_ancha_variable,LMS_CSV,alta,baja,baja,seguimiento_tutorias
+FU35-0571,Organismo publico,Costa Ficticia,grande,banda_ancha_variable,LMS_SiMS,baja,media,alta,laboratorios_remotos
+FU35-0572,Organismo publico,Costa Ficticia,grande,banda_ancha_variable,correo_hoja_calculo,media,media,baja,laboratorios_remotos
+FU35-0573,Organismo publico,Costa Ficticia,pequena,movil_predominante,LMS_CSV,media,alta,alta,colaboracion_institucional
+FU35-0574,Organismo publico,Valle Ficticio,pequena,fibra_disponible,sistemas_heterogeneos,baja,baja,baja,credenciales_competencias
+FU35-0575,Organismo publico,Region Austral Ficticia,pequena,fibra_disponible,ERP_APIs,baja,baja,media,gestion_espacios
+FU35-0576,Organismo publico,Region Austral Ficticia,pequena,banda_ancha_variable,ERP_APIs,media,alta,alta,seguimiento_tutorias
+FU35-0577,Organismo publico,Region Austral Ficticia,pequena,fibra_disponible,LMS_SiMS,baja,baja,media,credenciales_competencias
+FU35-0578,Organismo publico,Costa Ficticia,pequena,banda_ancha_variable,correo_hoja_calculo,media,alta,alta,seguimiento_tutorias
+FU35-0579,Organismo publico,Sierra Ficticia,pequena,fibra_disponible,sistemas_heterogeneos,media,baja,alta,gestion_espacios
+FU35-0580,Organismo publico,Sierra Ficticia,pequena,conectividad_mixta,ERP_APIs,baja,baja,baja,credenciales_competencias
+FU35-0581,Organismo publico,Costa Ficticia,micro,banda_ancha_variable,LMS_SiMS,baja,baja,media,credenciales_competencias
+FU35-0582,Organismo publico,Valle Ficticio,mediana,banda_ancha_variable,LMS_CSV,alta,media,alta,colaboracion_institucional
+FU35-0583,Organismo publico,Costa Ficticia,micro,fibra_disponible,LMS_SiMS,media,alta,alta,credenciales_competencias
+FU35-0584,Organismo publico,Costa Ficticia,mediana,fibra_disponible,LMS_CSV,alta,media,media,seguimiento_tutorias
+FU35-0585,Organismo publico,Ciudad Central Ficticia,mediana,conectividad_mixta,correo_hoja_calculo,media,alta,baja,seguimiento_tutorias
+FU35-0586,Organismo publico,Sierra Ficticia,pequena,movil_predominante,LMS_CSV,baja,media,baja,laboratorios_remotos
+FU35-0587,Organismo publico,Region Austral Ficticia,micro,movil_predominante,LMS_SiMS,baja,media,baja,gestion_espacios
+FU35-0588,Organismo publico,Valle Ficticio,pequena,conectividad_mixta,ERP_APIs,media,media,media,seguimiento_tutorias
+FU35-0589,Organismo publico,Valle Ficticio,micro,conectividad_mixta,ERP_APIs,alta,media,media,integracion_identidad
+FU35-0590,Organismo publico,Ciudad Central Ficticia,mediana,banda_ancha_variable,sistemas_heterogeneos,media,baja,media,integracion_identidad
+FU35-0591,Organismo publico,Region Austral Ficticia,micro,movil_predominante,LMS_SiMS,media,alta,baja,seguimiento_tutorias
+FU35-0592,Organismo publico,Costa Ficticia,mediana,fibra_disponible,sistemas_heterogeneos,baja,baja,alta,credenciales_competencias
+FU35-0593,Organismo publico,Ciudad Central Ficticia,pequena,movil_predominante,LMS_CSV,baja,baja,media,credenciales_competencias
+FU35-0594,Organismo publico,Costa Ficticia,pequena,conectividad_mixta,LMS_SiMS,media,media,alta,accesibilidad_contenido
+FU35-0595,Organismo publico,Costa Ficticia,micro,conectividad_mixta,sistemas_heterogeneos,baja,baja,media,gestion_espacios
+FU35-0596,Organismo publico,Costa Ficticia,pequena,fibra_disponible,correo_hoja_calculo,alta,media,media,gestion_espacios
+FU35-0597,Organismo publico,Costa Ficticia,grande,movil_predominante,ERP_APIs,baja,media,alta,laboratorios_remotos
+FU35-0598,Organismo publico,Region Austral Ficticia,pequena,fibra_disponible,ERP_APIs,media,media,baja,gestion_espacios
+FU35-0599,Organismo publico,Sierra Ficticia,pequena,conectividad_mixta,LMS_SiMS,media,baja,alta,accesibilidad_contenido
+FU35-0600,Organismo publico,Region Austral Ficticia,mediana,banda_ancha_variable,LMS_SiMS,alta,media,alta,credenciales_competencias
+FU35-0601,Organismo publico,Valle Ficticio,pequena,fibra_disponible,LMS_CSV,media,media,media,accesibilidad_contenido
+FU35-0602,Organismo publico,Valle Ficticio,pequena,conectividad_mixta,LMS_CSV,media,media,media,laboratorios_remotos
+FU35-0603,Organismo publico,Ciudad Central Ficticia,micro,banda_ancha_variable,LMS_SiMS,baja,alta,baja,colaboracion_institucional
+FU35-0604,Organismo publico,Sierra Ficticia,pequena,conectividad_mixta,LMS_SiMS,alta,baja,alta,gestion_espacios
+FU35-0605,Organismo publico,Sierra Ficticia,mediana,conectividad_mixta,sistemas_heterogeneos,baja,baja,baja,credenciales_competencias
+FU35-0606,Organismo publico,Sierra Ficticia,pequena,movil_predominante,ERP_APIs,baja,alta,media,integracion_identidad
+FU35-0607,Organismo publico,Costa Ficticia,mediana,fibra_disponible,ERP_APIs,alta,alta,baja,credenciales_competencias
+FU35-0608,Organismo publico,Sierra Ficticia,micro,conectividad_mixta,sistemas_heterogeneos,media,baja,media,seguimiento_tutorias
+FU35-0609,Organismo publico,Sierra Ficticia,pequena,conectividad_mixta,LMS_SiMS,alta,baja,media,laboratorios_remotos
+FU35-0610,Organismo publico,Costa Ficticia,grande,movil_predominante,LMS_SiMS,baja,media,baja,credenciales_competencias
+FU35-0611,Organismo publico,Sierra Ficticia,pequena,movil_predominante,sistemas_heterogeneos,baja,baja,baja,colaboracion_institucional
+FU35-0612,Organismo publico,Sierra Ficticia,mediana,fibra_disponible,LMS_SiMS,media,alta,media,seguimiento_tutorias
+FU35-0613,Organismo publico,Valle Ficticio,pequena,fibra_disponible,sistemas_heterogeneos,baja,baja,baja,accesibilidad_contenido
+FU35-0614,Organismo publico,Costa Ficticia,micro,banda_ancha_variable,LMS_CSV,baja,alta,baja,seguimiento_tutorias
+FU35-0615,Organismo publico,Valle Ficticio,mediana,fibra_disponible,LMS_SiMS,media,alta,alta,credenciales_competencias
+FU35-0616,Organismo publico,Ciudad Central Ficticia,mediana,movil_predominante,ERP_APIs,baja,media,alta,accesibilidad_contenido
+FU35-0617,Organismo publico,Ciudad Central Ficticia,pequena,movil_predominante,sistemas_heterogeneos,baja,alta,media,colaboracion_institucional
+FU35-0618,Organismo publico,Ciudad Central Ficticia,pequena,banda_ancha_variable,LMS_SiMS,baja,media,media,accesibilidad_contenido
+FU35-0619,Organismo publico,Sierra Ficticia,pequena,conectividad_mixta,ERP_APIs,alta,baja,media,laboratorios_remotos
+FU35-0620,Organismo publico,Sierra Ficticia,mediana,conectividad_mixta,correo_hoja_calculo,baja,media,alta,accesibilidad_contenido
+FU35-0621,Centro I+D,Valle Ficticio,mediana,banda_ancha_variable,ERP_APIs,baja,alta,alta,colaboracion_institucional
+FU35-0622,Centro I+D,Sierra Ficticia,pequena,fibra_disponible,LMS_CSV,alta,baja,baja,colaboracion_institucional
+FU35-0623,Centro I+D,Costa Ficticia,mediana,movil_predominante,correo_hoja_calculo,baja,baja,baja,credenciales_competencias
+FU35-0624,Centro I+D,Valle Ficticio,micro,banda_ancha_variable,sistemas_heterogeneos,alta,baja,baja,integracion_identidad
+FU35-0625,Centro I+D,Costa Ficticia,pequena,conectividad_mixta,sistemas_heterogeneos,baja,media,baja,seguimiento_tutorias
+FU35-0626,Centro I+D,Ciudad Central Ficticia,mediana,fibra_disponible,LMS_CSV,media,alta,alta,gestion_espacios
+FU35-0627,Centro I+D,Valle Ficticio,pequena,fibra_disponible,ERP_APIs,baja,baja,alta,credenciales_competencias
+FU35-0628,Centro I+D,Ciudad Central Ficticia,pequena,banda_ancha_variable,LMS_SiMS,media,baja,baja,gestion_espacios
+FU35-0629,Centro I+D,Region Austral Ficticia,mediana,conectividad_mixta,LMS_CSV,baja,media,alta,colaboracion_institucional
+FU35-0630,Centro I+D,Sierra Ficticia,pequena,conectividad_mixta,LMS_CSV,media,alta,baja,seguimiento_tutorias
+FU35-0631,Centro I+D,Region Austral Ficticia,mediana,banda_ancha_variable,ERP_APIs,alta,alta,media,gestion_espacios
+FU35-0632,Centro I+D,Valle Ficticio,mediana,fibra_disponible,ERP_APIs,media,media,alta,colaboracion_institucional
+FU35-0633,Centro I+D,Valle Ficticio,pequena,banda_ancha_variable,correo_hoja_calculo,baja,media,alta,seguimiento_tutorias
+FU35-0634,Centro I+D,Region Austral Ficticia,pequena,fibra_disponible,LMS_SiMS,alta,alta,media,accesibilidad_contenido
+FU35-0635,Centro I+D,Costa Ficticia,pequena,fibra_disponible,LMS_CSV,alta,baja,alta,colaboracion_institucional
+FU35-0636,Centro I+D,Ciudad Central Ficticia,mediana,fibra_disponible,correo_hoja_calculo,baja,media,media,credenciales_competencias
+FU35-0637,Centro I+D,Ciudad Central Ficticia,mediana,fibra_disponible,LMS_CSV,media,alta,media,colaboracion_institucional
+FU35-0638,Centro I+D,Valle Ficticio,grande,conectividad_mixta,sistemas_heterogeneos,baja,alta,baja,laboratorios_remotos
+FU35-0639,Centro I+D,Region Austral Ficticia,micro,banda_ancha_variable,LMS_SiMS,media,alta,media,colaboracion_institucional
+FU35-0640,Centro I+D,Region Austral Ficticia,micro,fibra_disponible,LMS_CSV,baja,media,media,accesibilidad_contenido
+FU35-0641,Centro I+D,Region Austral Ficticia,grande,movil_predominante,LMS_CSV,alta,baja,media,credenciales_competencias
+FU35-0642,Centro I+D,Valle Ficticio,pequena,banda_ancha_variable,correo_hoja_calculo,media,media,alta,credenciales_competencias
+FU35-0643,Centro I+D,Ciudad Central Ficticia,micro,banda_ancha_variable,LMS_SiMS,media,media,alta,colaboracion_institucional
+FU35-0644,Centro I+D,Costa Ficticia,pequena,movil_predominante,LMS_SiMS,media,alta,alta,accesibilidad_contenido
+FU35-0645,Centro I+D,Region Austral Ficticia,micro,banda_ancha_variable,ERP_APIs,media,alta,media,laboratorios_remotos
+FU35-0646,Centro I+D,Ciudad Central Ficticia,pequena,conectividad_mixta,LMS_SiMS,baja,alta,baja,gestion_espacios
+FU35-0647,Centro I+D,Valle Ficticio,mediana,fibra_disponible,LMS_SiMS,baja,baja,alta,integracion_identidad
+FU35-0648,Centro I+D,Sierra Ficticia,mediana,fibra_disponible,LMS_SiMS,baja,media,media,seguimiento_tutorias
+FU35-0649,Centro I+D,Sierra Ficticia,micro,fibra_disponible,sistemas_heterogeneos,alta,alta,media,laboratorios_remotos
+FU35-0650,Centro I+D,Sierra Ficticia,pequena,movil_predominante,ERP_APIs,baja,baja,baja,colaboracion_institucional
+FU35-0651,Centro I+D,Valle Ficticio,grande,conectividad_mixta,LMS_SiMS,baja,baja,alta,laboratorios_remotos
+FU35-0652,Centro I+D,Valle Ficticio,micro,conectividad_mixta,LMS_CSV,media,media,baja,colaboracion_institucional
+FU35-0653,Centro I+D,Region Austral Ficticia,pequena,conectividad_mixta,LMS_CSV,media,baja,alta,integracion_identidad
+FU35-0654,Centro I+D,Sierra Ficticia,micro,movil_predominante,LMS_SiMS,baja,baja,baja,gestion_espacios
+FU35-0655,Centro I+D,Region Austral Ficticia,pequena,conectividad_mixta,correo_hoja_calculo,baja,alta,media,colaboracion_institucional
+FU35-0656,Centro I+D,Costa Ficticia,micro,fibra_disponible,correo_hoja_calculo,alta,baja,baja,gestion_espacios
+FU35-0657,Centro I+D,Sierra Ficticia,pequena,conectividad_mixta,LMS_SiMS,media,alta,baja,integracion_identidad
+FU35-0658,Centro I+D,Sierra Ficticia,pequena,fibra_disponible,sistemas_heterogeneos,baja,alta,baja,colaboracion_institucional
+FU35-0659,Centro I+D,Sierra Ficticia,mediana,conectividad_mixta,ERP_APIs,alta,baja,baja,colaboracion_institucional
+FU35-0660,Centro I+D,Valle Ficticio,pequena,fibra_disponible,sistemas_heterogeneos,baja,media,baja,credenciales_competencias
+FU35-0661,Organizacion comunitaria,Region Austral Ficticia,micro,banda_ancha_variable,LMS_CSV,baja,alta,media,integracion_identidad
+FU35-0662,Organizacion comunitaria,Costa Ficticia,grande,banda_ancha_variable,sistemas_heterogeneos,baja,media,media,integracion_identidad
+FU35-0663,Organizacion comunitaria,Valle Ficticio,grande,fibra_disponible,correo_hoja_calculo,baja,media,alta,seguimiento_tutorias
+FU35-0664,Organizacion comunitaria,Ciudad Central Ficticia,pequena,banda_ancha_variable,LMS_CSV,alta,baja,alta,gestion_espacios
+FU35-0665,Organizacion comunitaria,Valle Ficticio,grande,movil_predominante,sistemas_heterogeneos,alta,baja,baja,credenciales_competencias
+FU35-0666,Organizacion comunitaria,Ciudad Central Ficticia,pequena,conectividad_mixta,correo_hoja_calculo,media,baja,alta,gestion_espacios
+FU35-0667,Organizacion comunitaria,Region Austral Ficticia,pequena,fibra_disponible,LMS_SiMS,media,media,baja,integracion_identidad
+FU35-0668,Organizacion comunitaria,Sierra Ficticia,grande,fibra_disponible,LMS_SiMS,baja,baja,baja,gestion_espacios
+FU35-0669,Organizacion comunitaria,Valle Ficticio,micro,fibra_disponible,LMS_SiMS,baja,alta,alta,seguimiento_tutorias
+FU35-0670,Organizacion comunitaria,Valle Ficticio,micro,conectividad_mixta,correo_hoja_calculo,baja,alta,alta,integracion_identidad
+FU35-0671,Organizacion comunitaria,Costa Ficticia,mediana,banda_ancha_variable,LMS_SiMS,baja,alta,alta,credenciales_competencias
+FU35-0672,Organizacion comunitaria,Ciudad Central Ficticia,mediana,fibra_disponible,correo_hoja_calculo,media,alta,media,integracion_identidad
+FU35-0673,Organizacion comunitaria,Valle Ficticio,pequena,banda_ancha_variable,sistemas_heterogeneos,baja,baja,baja,laboratorios_remotos
+FU35-0674,Organizacion comunitaria,Ciudad Central Ficticia,micro,conectividad_mixta,ERP_APIs,media,baja,media,integracion_identidad
+FU35-0675,Organizacion comunitaria,Costa Ficticia,micro,conectividad_mixta,LMS_CSV,baja,baja,baja,seguimiento_tutorias
+FU35-0676,Organizacion comunitaria,Sierra Ficticia,pequena,movil_predominante,LMS_CSV,baja,media,alta,integracion_identidad
+FU35-0677,Organizacion comunitaria,Valle Ficticio,pequena,conectividad_mixta,sistemas_heterogeneos,alta,alta,baja,gestion_espacios
+FU35-0678,Organizacion comunitaria,Valle Ficticio,pequena,banda_ancha_variable,correo_hoja_calculo,media,alta,alta,gestion_espacios
+FU35-0679,Organizacion comunitaria,Valle Ficticio,pequena,conectividad_mixta,sistemas_heterogeneos,media,alta,alta,integracion_identidad
+FU35-0680,Organizacion comunitaria,Valle Ficticio,pequena,banda_ancha_variable,sistemas_heterogeneos,media,media,baja,laboratorios_remotos
+FU35-0681,Organizacion comunitaria,Ciudad Central Ficticia,grande,movil_predominante,ERP_APIs,media,alta,media,integracion_identidad
+FU35-0682,Organizacion comunitaria,Sierra Ficticia,pequena,conectividad_mixta,LMS_SiMS,baja,baja,baja,credenciales_competencias
+FU35-0683,Organizacion comunitaria,Sierra Ficticia,pequena,movil_predominante,LMS_CSV,media,baja,media,laboratorios_remotos
+FU35-0684,Organizacion comunitaria,Sierra Ficticia,pequena,fibra_disponible,LMS_CSV,alta,baja,alta,gestion_espacios
+FU35-0685,Organizacion comunitaria,Ciudad Central Ficticia,mediana,banda_ancha_variable,LMS_SiMS,media,baja,baja,seguimiento_tutorias
+FU35-0686,Organizacion comunitaria,Costa Ficticia,micro,banda_ancha_variable,LMS_CSV,media,media,media,credenciales_competencias
+FU35-0687,Organizacion comunitaria,Valle Ficticio,mediana,movil_predominante,ERP_APIs,baja,media,media,gestion_espacios
+FU35-0688,Organizacion comunitaria,Costa Ficticia,pequena,banda_ancha_variable,LMS_SiMS,alta,media,alta,gestion_espacios
+FU35-0689,Organizacion comunitaria,Valle Ficticio,mediana,conectividad_mixta,ERP_APIs,media,media,alta,colaboracion_institucional
+FU35-0690,Organizacion comunitaria,Valle Ficticio,micro,banda_ancha_variable,sistemas_heterogeneos,baja,baja,media,colaboracion_institucional
+FU35-0691,Organizacion comunitaria,Costa Ficticia,pequena,conectividad_mixta,correo_hoja_calculo,media,baja,alta,laboratorios_remotos
+FU35-0692,Organizacion comunitaria,Ciudad Central Ficticia,mediana,fibra_disponible,sistemas_heterogeneos,media,media,alta,integracion_identidad
+FU35-0693,Organizacion comunitaria,Region Austral Ficticia,micro,fibra_disponible,sistemas_heterogeneos,baja,alta,media,gestion_espacios
+FU35-0694,Organizacion comunitaria,Costa Ficticia,micro,fibra_disponible,LMS_SiMS,alta,baja,alta,gestion_espacios
+FU35-0695,Organizacion comunitaria,Costa Ficticia,micro,banda_ancha_variable,ERP_APIs,media,media,baja,integracion_identidad
+FU35-0696,Organizacion comunitaria,Sierra Ficticia,micro,fibra_disponible,LMS_CSV,alta,baja,alta,integracion_identidad
+FU35-0697,Organizacion comunitaria,Region Austral Ficticia,grande,banda_ancha_variable,LMS_CSV,alta,baja,media,seguimiento_tutorias
+FU35-0698,Organizacion comunitaria,Region Austral Ficticia,grande,fibra_disponible,ERP_APIs,media,media,media,colaboracion_institucional
+FU35-0699,Organizacion comunitaria,Sierra Ficticia,pequena,banda_ancha_variable,sistemas_heterogeneos,media,media,alta,laboratorios_remotos
+FU35-0700,Organizacion comunitaria,Costa Ficticia,pequena,conectividad_mixta,sistemas_heterogeneos,media,media,media,credenciales_competencias
