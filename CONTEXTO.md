@@ -2,7 +2,7 @@
 
 Qué es el producto y qué decidimos hasta ahora. Leer antes de empezar cualquier hito: el dossier es uno solo y cada hito hereda los anteriores. Si un hito cambia algo de esta página, se actualiza esta página en el mismo commit.
 
-Última actualización: H05 (05/12/2026).
+Última actualización: H06 (05/12/2026).
 
 ## 1. Producto en una línea
 
@@ -25,6 +25,7 @@ CGE permite que un **coordinador académico** consulte qué capacidades demostr�
 | D-003 | H03 | Revalidación asíncrona: pedido con plazo (5 días hábiles), estado y responsable; solo el docente revalida | Los docentes no responden la mayoría de los pedidos o la planilla con mail logra el mismo indicador |
 | D-004 | H04 | PaaS gestionado en nube pública (CGE ofrecido como SaaS), aislamiento **bridge**: aplicación compartida y una base por institución; un conector por institución | Una segunda base o el crecimiento de B superan los USD 20 de margen; una institución exige retener identificadores; el PaaS no admite base por institución o exportación; la base es cuello de botella |
 | D-005 | H05 | Ante la pérdida de un dominio en el pico, **degradar** a la operación esencial (consulta y registro de decisión) en lugar de reservar un tercer dominio; mejorar puntos recuperables (≤ 10 min) y restauración automatizada, con backup independiente en otra región | La dirección no acepta suspender la carga docente en el pico (pasa a reserva, USD 40/mes más) o el ensayo/contrato no alcanzan RPO 10 min y RTO 40 min |
+| D-006 | H06 | Indicadores = estudiantes distintos ÷ elegibles al corte (nunca filas ni activos). Con cobertura completa se publican tasas y alertas con revisión humana; con cobertura incompleta, solo conteos «preliminar» y se bloquean tasas y alertas de esa institución y del global | La institución no puede entregar elegibles por corte (solo conteos y KPI 3) o dos cortes seguidos quedan incompletos (revisar D-002/D-004) |
 
 ## 4. Invariantes: lo que ningún hito puede romper
 
@@ -50,6 +51,7 @@ CGE permite que un **coordinador académico** consulte qué capacidades demostr�
 - Fallas cubiertas: caída de la API de B (último estado validado con fecha, reintento idempotente) y corte de conectividad del ancla (no consulta ni carga; origen sigue como fuente de verdad).
 - Salida: exportación por institución en formato abierto, prueba de restauración, plazo contractual, reversión.
 - Continuidad (H05): dos dominios de falla de la capa de aplicación (modelo lógico; sin acceso a hosts). Modo esencial: sigue la consulta y el registro de decisión; se suspenden la importación de B, la carga manual C1 («carga suspendida temporalmente»), exportaciones e informes; se congelan los plazos de revalidación. Dependencia común: servicio de base gestionada y región → backup independiente en otra región. Con los datos actuales el RPO (25 vs 10 min) y el RTO (43 vs 40 min) no se cumplen: son objetivos a ensayar. Las 3 réplicas se reparten 2 + 1: en el peor caso queda 1 (18 RPS de 42). Tras restaurar, la ventana perdida no se da por registrada: lo de B se reimporta por ID externo y a quienes operaron en esa ventana se les pide volver a cargar vínculos, revalidaciones y decisiones. Requisito: los registros de acceso se guardan fuera de la base.
+- BI (H06): decisión táctica de la dirección (en qué capacidades reforzar acompañamiento al corte mensual). Copia analítica por institución, nunca la base operativa; publicación suspendida en modo esencial. Modelo: FactVínculo (estudiante–capacidad–vínculo, última versión, deduplicado por institución + ID; solo vínculos validados) y FactElegibilidad (estudiante–perfil–corte); dimensiones Institución, Fecha (evidencia/recepción), Perfil, Capacidad + prerrequisitos, Estudiante seudonimizado. KPI 1 cobertura demostrada, KPI 2 brecha en prerrequisitos, KPI 3 compuerta de calidad (fuentes completas ÷ esperadas). Un dato faltante no es cero.
 
 ## 7. Supuestos abiertos (a comprobar)
 
@@ -58,6 +60,7 @@ CGE permite que un **coordinador académico** consulte qué capacidades demostr�
 - La base gestionada admite una base por institución dentro del costo; el PaaS incluye backup (verificar contrato).
 - Umbral de vigencia de 30 días y plazo de revalidación de 5 días hábiles.
 - El proveedor ofrece puntos recuperables cada ≤ 10 min y restauración en otra región dentro de los USD 85 de presupuesto restante; la restauración automatizada baja a ≤ 19 min (H05).
+- La institución entrega la lista de elegibles por perfil y corte (CSV con manifiesto) y el catálogo de prerrequisitos se mantiene versionado (H06).
 
 ## 8. Fuentes primarias ya usadas
 
@@ -65,4 +68,4 @@ CGE permite que un **coordinador académico** consulte qué capacidades demostr�
 - OMG, BPMN v2.0.2 (enero 2014) — H03.
 - Microsoft, Azure Architecture Center: Tenancy models for a multitenant solution — H04.
 - NIST SP 800-34 Rev. 1, Contingency Planning Guide for Federal Information Systems (mayo 2010), §3.2.1 RTO y RPO — H05.
-- NIST SP 800-145 (septiembre 2011) y AWS Shared Responsibility Model — referencias de la clase 02.
+- Microsoft, Understand star schema and the importance for Power BI (ms.date 30/12/2024) — H06.- NIST SP 800-145 (septiembre 2011) y AWS Shared Responsibility Model — referencias de la clase 02.
