@@ -2,7 +2,7 @@
 
 Qué es el producto y qué decidimos hasta ahora. Leer antes de empezar cualquier hito: el dossier es uno solo y cada hito hereda los anteriores. Si un hito cambia algo de esta página, se actualiza esta página en el mismo commit.
 
-Última actualización: H04 (05/12/2026).
+Última actualización: H05 (05/12/2026).
 
 ## 1. Producto en una línea
 
@@ -24,6 +24,7 @@ CGE permite que un **coordinador académico** consulte qué capacidades demostr�
 | D-002 | H02 | Carga manual de vínculos con referencia al sistema origen (sin copiar notas). Desde H04 se decide **por institución**: manual en el ancla, conector API en B | La carga docente es insostenible o el instituto confirma exportaciones estructuradas (pasar a CSV) |
 | D-003 | H03 | Revalidación asíncrona: pedido con plazo (5 días hábiles), estado y responsable; solo el docente revalida | Los docentes no responden la mayoría de los pedidos o la planilla con mail logra el mismo indicador |
 | D-004 | H04 | PaaS gestionado en nube pública (CGE ofrecido como SaaS), aislamiento **bridge**: aplicación compartida y una base por institución; un conector por institución | Una segunda base o el crecimiento de B superan los USD 20 de margen; una institución exige retener identificadores; el PaaS no admite base por institución o exportación; la base es cuello de botella |
+| D-005 | H05 | Ante la pérdida de un dominio en el pico, **degradar** a la operación esencial (consulta y registro de decisión) en lugar de reservar un tercer dominio; mejorar puntos recuperables (≤ 10 min) y restauración automatizada, con backup independiente en otra región | La dirección no acepta suspender la carga docente en el pico (pasa a reserva, USD 40/mes más) o el ensayo/contrato no alcanzan RPO 10 min y RTO 40 min |
 
 ## 4. Invariantes: lo que ningún hito puede romper
 
@@ -48,6 +49,7 @@ CGE permite que un **coordinador académico** consulte qué capacidades demostr�
 - Carga de diseño (datos didácticos): ancla 40 concurrentes; institución B 240; 0,15 solicitudes/s por usuario; 18 RPS útiles por réplica → combinado 42 RPS, 3 réplicas, USD 930/mes en G.
 - Fallas cubiertas: caída de la API de B (último estado validado con fecha, reintento idempotente) y corte de conectividad del ancla (no consulta ni carga; origen sigue como fuente de verdad).
 - Salida: exportación por institución en formato abierto, prueba de restauración, plazo contractual, reversión.
+- Continuidad (H05): dos dominios de falla de la capa de aplicación (modelo lógico; sin acceso a hosts). Modo esencial: sigue la consulta y el registro de decisión; se suspenden la importación de B, la carga manual C1 («carga suspendida temporalmente»), exportaciones e informes; se congelan los plazos de revalidación. Dependencia común: servicio de base gestionada y región → backup independiente en otra región. Con los datos actuales el RPO (25 vs 10 min) y el RTO (43 vs 40 min) no se cumplen: son objetivos a ensayar.
 
 ## 7. Supuestos abiertos (a comprobar)
 
@@ -55,10 +57,12 @@ CGE permite que un **coordinador académico** consulte qué capacidades demostr�
 - Institución B: identidad federada y API autorizada (hipótesis del ejercicio).
 - La base gestionada admite una base por institución dentro del costo; el PaaS incluye backup (verificar contrato).
 - Umbral de vigencia de 30 días y plazo de revalidación de 5 días hábiles.
+- El proveedor ofrece puntos recuperables cada ≤ 10 min y restauración en otra región dentro de los USD 85 de presupuesto restante; la restauración automatizada baja a ≤ 19 min (H05).
 
 ## 8. Fuentes primarias ya usadas
 
 - 1EdTech, CASE Service v1.1 Information Model (Final, 24/01/2025) — H01, H02.
 - OMG, BPMN v2.0.2 (enero 2014) — H03.
 - Microsoft, Azure Architecture Center: Tenancy models for a multitenant solution — H04.
+- NIST SP 800-34 Rev. 1, Contingency Planning Guide for Federal Information Systems (mayo 2010), §3.2.1 RTO y RPO — H05.
 - NIST SP 800-145 (septiembre 2011) y AWS Shared Responsibility Model — referencias de la clase 02.

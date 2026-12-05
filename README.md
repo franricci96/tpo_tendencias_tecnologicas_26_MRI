@@ -26,7 +26,7 @@ tools/           scripts para generar el Word y el PDF
 | H02 | Mapa de integración (D-002) | 05/12 09:00 | Entregado |
 | H03 | Experiencia y transformación (D-003) | 05/12 09:00 | Entregado |
 | H04 | Decisión Cloud (D-004) | Clase 02 (05/12) | Listo; corregido tras revisión de Juan Manuel |
-| H05 | Capacidad y continuidad | A confirmar (aparece en la clase 02) | Pendiente de guía |
+| H05 | Capacidad y continuidad (D-005) | A confirmar (clase 02) | Listo |
 | H06 | Ficha BI | A confirmar (aparece en la clase 02) | Pendiente de guía |
 | H07–H16 | — | — | Pendiente de guía |
 
