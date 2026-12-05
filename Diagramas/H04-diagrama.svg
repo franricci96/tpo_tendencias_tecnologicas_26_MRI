@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1010" height="560" viewBox="0 0 1010 560" font-family="Segoe UI, Calibri, Arial, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F3864"/></marker>
+    <marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7F7F7F"/></marker>
+  </defs>
+  <rect width="1010" height="560" fill="#FFFFFF"/>
+
+  <!-- institutions -->
+  <rect x="10" y="10" width="290" height="250" rx="8" fill="#F2F2F2"/>
+  <text x="155" y="32" text-anchor="middle" font-size="13" font-weight="700" fill="#404040">INSTITUCIÓN ANCLA · FU35-0168</text>
+  <rect x="10" y="275" width="290" height="275" rx="8" fill="#F2F2F2"/>
+  <text x="155" y="297" text-anchor="middle" font-size="13" font-weight="700" fill="#404040">INSTITUCIÓN B (SUPUESTO)</text>
+
+  <!-- provider and startup -->
+  <rect x="335" y="10" width="665" height="540" rx="8" fill="#FFF7E6"/>
+  <text x="667" y="32" text-anchor="middle" font-size="13" font-weight="700" fill="#7F6000">PROVEEDOR CLOUD · PaaS (opera entrada, runtime y bases)</text>
+  <rect x="555" y="50" width="430" height="350" rx="8" fill="#E8EEF8" stroke="#1F3864" stroke-dasharray="6 4"/>
+  <text x="770" y="72" text-anchor="middle" font-size="13" font-weight="700" fill="#1F3864">STARTUP · CGE (código, autorización, conectores)</text>
+
+  <g font-size="12.5" fill="#1A1A1A" text-anchor="middle">
+    <rect x="30" y="50" width="250" height="48" rx="6" fill="#FFF" stroke="#595959"/>
+    <text x="155" y="71" font-weight="700">Docente / coordinador</text><text x="155" y="88">+ navegador</text>
+    <rect x="30" y="185" width="250" height="48" rx="6" fill="#FFF" stroke="#595959"/>
+    <text x="155" y="206" font-weight="700">Sistema origen</text><text x="155" y="223">(sin API confirmada)</text>
+
+    <rect x="30" y="315" width="250" height="40" rx="6" fill="#FFF" stroke="#595959"/>
+    <text x="155" y="340" font-weight="700">Usuarios + navegador</text>
+    <rect x="30" y="390" width="250" height="40" rx="6" fill="#FFF" stroke="#595959"/>
+    <text x="155" y="415" font-weight="700">Identidad federada</text>
+    <rect x="30" y="475" width="250" height="48" rx="6" fill="#FFF" stroke="#595959"/>
+    <text x="155" y="496" font-weight="700">API autorizada</text><text x="155" y="513">del sistema origen</text>
+
+    <rect x="365" y="200" width="160" height="56" rx="6" fill="#FFF" stroke="#BF9000"/>
+    <text x="445" y="223" font-weight="700">Entrada TLS</text><text x="445" y="241">+ balanceador</text>
+
+    <rect x="580" y="200" width="175" height="56" rx="6" fill="#FFF" stroke="#1F3864"/>
+    <text x="667" y="223" font-weight="700">Autorización</text><text x="667" y="241">+ tenant verificado</text>
+    <rect x="790" y="200" width="175" height="56" rx="6" fill="#FFF" stroke="#1F3864"/>
+    <text x="877" y="223" font-weight="700">Servicio CGE</text><text x="877" y="241">(réplicas sin estado)</text>
+    <rect x="790" y="95" width="175" height="48" rx="6" fill="#FFF" stroke="#1F3864"/>
+    <text x="877" y="116" font-weight="700">Auditoría</text><text x="877" y="133">y exportación</text>
+    <rect x="580" y="320" width="150" height="56" rx="6" fill="#FFF" stroke="#1F3864"/>
+    <text x="655" y="343" font-weight="700">Conector API B</text><text x="655" y="361">(solo lectura)</text>
+
+    <rect x="580" y="460" width="150" height="50" rx="6" fill="#FFF" stroke="#BF9000"/>
+    <text x="655" y="490" font-weight="700">Base B</text>
+    <rect x="820" y="460" width="150" height="50" rx="6" fill="#FFF" stroke="#BF9000"/>
+    <text x="895" y="490" font-weight="700">Base ancla</text>
+  </g>
+
+  <g stroke="#1F3864" stroke-width="1.8" fill="none">
+    <polyline points="280,74 330,74 330,215 363,215" marker-end="url(#a)"/>
+    <polyline points="280,335 330,335 330,242 363,242" marker-end="url(#a)"/>
+    <line x1="525" y1="228" x2="578" y2="228" marker-end="url(#a)"/>
+    <line x1="755" y1="228" x2="788" y2="228" marker-end="url(#a)"/>
+    <line x1="877" y1="200" x2="877" y2="145" marker-end="url(#a)"/>
+    <line x1="800" y1="256" x2="705" y2="458" marker-end="url(#a)"/>
+    <line x1="905" y1="256" x2="905" y2="458" marker-end="url(#a)"/>
+    <line x1="655" y1="376" x2="655" y2="458" marker-end="url(#a)"/>
+    <polyline points="580,360 545,360 545,499 282,499" marker-end="url(#a)"/>
+  </g>
+  <g stroke="#7F7F7F" stroke-width="1.8" fill="none" stroke-dasharray="7 4">
+    <polyline points="280,410 560,410 560,270 600,270 600,258" marker-end="url(#g)"/>
+    <line x1="155" y1="98" x2="155" y2="183" marker-end="url(#g)"/>
+  </g>
+
+  <g font-size="11.5" fill="#1F3864">
+    <text x="338" y="100">HTTPS: consulta</text><text x="338" y="114">y carga manual (C1)</text>
+    <text x="338" y="300">HTTPS +</text><text x="338" y="314">token federado</text>
+    <text x="768" y="420">solo su tenant</text>
+    <text x="912" y="330">solo su tenant</text>
+    <text x="365" y="474">lectura versionada,</text><text x="365" y="489">reintento idempotente</text>
+  </g>
+  <g font-size="11.5" fill="#595959">
+    <text x="380" y="403">identidad verificada</text>
+    <text x="163" y="145">abre la referencia</text><text x="163" y="159">para verificar</text>
+  </g>
+</svg>
