@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1010" height="385" viewBox="0 0 1010 385" font-family="Segoe UI, Calibri, Arial, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F3864"/></marker>
+    <marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7F7F7F"/></marker>
+  </defs>
+  <rect width="1010" height="385" fill="#FFFFFF"/>
+
+  <rect x="10" y="10" width="200" height="365" rx="8" fill="#F2F2F2"/>
+  <text x="110" y="33" text-anchor="middle" font-size="13" font-weight="700" fill="#404040">INSTITUCIÓN ANCLA</text>
+  <rect x="270" y="10" width="485" height="365" rx="8" fill="#E8EEF8"/>
+  <text x="512" y="33" text-anchor="middle" font-size="13" font-weight="700" fill="#1F3864">CGE · BASE DEL ANCLA</text>
+  <rect x="800" y="10" width="200" height="365" rx="8" fill="#FFF7E6"/>
+  <text x="900" y="33" text-anchor="middle" font-size="13" font-weight="700" fill="#7F6000">ACCIÓN</text>
+
+  <g font-size="12.5" fill="#1A1A1A" text-anchor="middle">
+    <rect x="25" y="65" width="170" height="54" rx="6" fill="#FFF" stroke="#595959"/>
+    <text x="110" y="88" font-weight="700">Sistema origen</text><text x="110" y="106">registro de evaluación</text>
+    <rect x="25" y="180" width="170" height="54" rx="6" fill="#FFF" stroke="#595959"/>
+    <text x="110" y="203" font-weight="700">Exportación 01:00</text><text x="110" y="221">CSV + manifiesto</text>
+
+    <rect x="285" y="180" width="130" height="54" rx="6" fill="#FFF" stroke="#1F3864"/>
+    <text x="350" y="203" font-weight="700">Staging</text><text x="350" y="221">restringido, 30 días</text>
+    <rect x="445" y="180" width="130" height="54" rx="6" fill="#FFF" stroke="#1F3864"/>
+    <text x="510" y="203" font-weight="700">Validación</text><text x="510" y="221">y deduplicado</text>
+    <rect x="610" y="180" width="130" height="54" rx="6" fill="#FFF" stroke="#1F3864"/>
+    <text x="675" y="203" font-weight="700">Curado</text><text x="675" y="221">registros evaluados</text>
+    <rect x="445" y="65" width="130" height="54" rx="6" fill="#FFF" stroke="#1F3864"/>
+    <text x="510" y="88" font-weight="700">Vínculos</text><text x="510" y="106">validados</text>
+    <rect x="445" y="300" width="130" height="54" rx="6" fill="#FFF" stroke="#C00000"/>
+    <text x="510" y="323" font-weight="700">Cuarentena</text><text x="510" y="341">con motivo</text>
+    <rect x="610" y="300" width="130" height="54" rx="6" fill="#FFF" stroke="#1F3864"/>
+    <text x="675" y="323" font-weight="700">Copia analítica</text><text x="675" y="341">KPI 1, 2 y 3</text>
+
+    <rect x="815" y="65" width="170" height="54" rx="6" fill="#FFF" stroke="#BF9000"/>
+    <text x="900" y="88" font-weight="700">Docente</text><text x="900" y="106">crea y valida el vínculo</text>
+    <rect x="815" y="180" width="170" height="54" rx="6" fill="#FFF" stroke="#BF9000"/>
+    <text x="900" y="203" font-weight="700">Coordinador</text><text x="900" y="221">consulta a las 08:00</text>
+    <rect x="815" y="300" width="170" height="54" rx="6" fill="#FFF" stroke="#BF9000"/>
+    <text x="900" y="323" font-weight="700">Dirección</text><text x="900" y="341">decisión mensual</text>
+  </g>
+
+  <g stroke="#1F3864" stroke-width="1.8" fill="none">
+    <line x1="110" y1="119" x2="110" y2="178" marker-end="url(#a)"/>
+    <line x1="195" y1="207" x2="283" y2="207" marker-end="url(#a)"/>
+    <line x1="415" y1="207" x2="443" y2="207" marker-end="url(#a)"/>
+    <line x1="575" y1="207" x2="608" y2="207" marker-end="url(#a)"/>
+    <line x1="510" y1="234" x2="510" y2="298" marker-end="url(#a)"/>
+    <line x1="740" y1="207" x2="813" y2="207" marker-end="url(#a)"/>
+    <polyline points="675,180 675,108 813,108" marker-end="url(#a)"/>
+    <line x1="815" y1="80" x2="577" y2="80" marker-end="url(#a)"/>
+    <polyline points="575,108 592,108 592,327 608,327" marker-end="url(#a)"/>
+    <line x1="740" y1="327" x2="813" y2="327" marker-end="url(#a)"/>
+  </g>
+  <polyline points="445,327 110,327 110,236" stroke="#7F7F7F" stroke-width="1.8" fill="none" stroke-dasharray="7 4" marker-end="url(#g)"/>
+
+  <g font-size="11.5" fill="#1F3864">
+    <text x="240" y="181" text-anchor="middle">entrega</text><text x="240" y="196" text-anchor="middle">02:00</text>
+    <text x="683" y="140">registros</text><text x="683" y="155">sin vínculo</text>
+    <text x="777" y="198" text-anchor="middle">señal</text>
+  </g>
+  <text x="280" y="318" text-anchor="middle" font-size="11.5" fill="#595959">corregir y reprocesar</text>
+</svg>

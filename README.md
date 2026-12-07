@@ -28,7 +28,8 @@ tools/           scripts para generar el Word y el PDF
 | H04 | Decisión Cloud (D-004) | Clase 02 (05/12) | Listo; corregido tras revisión de Juan Manuel |
 | H05 | Capacidad y continuidad (D-005) | A confirmar (clase 02) | Listo |
 | H06 | Ficha BI (D-006) | A confirmar (clase 02) | Listo |
-| H07–H16 | — | — | Pendiente de guía |
+| H07 | Plataforma y flujo de datos (D-007) | A confirmar (clase 03) | Listo |
+| H08–H16 | — | — | Pendiente de guía |
 
 Actualizar esta tabla en cada entrega.
 
