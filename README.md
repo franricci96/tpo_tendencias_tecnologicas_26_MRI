@@ -31,7 +31,8 @@ tools/           scripts para generar el Word y el PDF
 | H07 | Plataforma y flujo de datos (D-007) | A confirmar (clase 03) | Listo |
 | H08 | EDA, DW y señal accionable (D-008) | A confirmar (clase 03) | Listo |
 | H09 | Analítica para cambiar una decisión (D-009) | A confirmar (clase 03) | Listo |
-| H10–H16 | — | — | Pendiente de guía |
+| H10 | Una decisión explicable (D-010) | A confirmar (clase 04) | Listo |
+| H11–H16 | — | — | Pendiente de guía |
 
 Actualizar esta tabla en cada entrega.
 

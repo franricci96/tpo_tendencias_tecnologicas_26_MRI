@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" font-family="Segoe UI, Calibri, Arial, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F3864"/></marker>
+  </defs>
+  <rect width="1000" height="300" fill="#FFFFFF"/>
+
+  <g font-size="12.5" text-anchor="middle">
+    <rect x="10" y="20" width="125" height="64" rx="6" fill="#1F3864"/>
+    <text x="72" y="42" font-weight="700" fill="#FFF">Consulta C2</text><text x="72" y="59" font-size="11" fill="#FFF">estados, prerrequisitos,</text><text x="72" y="74" font-size="11" fill="#FFF">señal y avisos</text>
+
+    <rect x="160" y="20" width="130" height="64" rx="6" fill="#FFF7E6" stroke="#BF9000"/>
+    <text x="225" y="40" font-weight="700" fill="#1A1A1A">Regla 1</text><text x="225" y="57" fill="#1A1A1A">¿Falta un dato?</text>
+    <rect x="300" y="20" width="130" height="64" rx="6" fill="#FFF7E6" stroke="#BF9000"/>
+    <text x="365" y="40" font-weight="700" fill="#1A1A1A">Regla 2</text><text x="365" y="57" font-size="11.5" fill="#1A1A1A">¿Registro sin vincular</text><text x="365" y="73" font-size="11.5" fill="#1A1A1A">o cambio en el origen?</text>
+    <rect x="440" y="20" width="130" height="64" rx="6" fill="#FFF7E6" stroke="#BF9000"/>
+    <text x="505" y="40" font-weight="700" fill="#1A1A1A">Regla 3</text><text x="505" y="57" fill="#1A1A1A">¿Insuficiente aquí</text><text x="505" y="73" fill="#1A1A1A">y en un prerrequisito?</text>
+    <rect x="580" y="20" width="130" height="64" rx="6" fill="#FFF7E6" stroke="#BF9000"/>
+    <text x="645" y="40" font-weight="700" fill="#1A1A1A">Regla 4</text><text x="645" y="57" fill="#1A1A1A">¿Insuficiente</text><text x="645" y="73" fill="#1A1A1A">en la capacidad?</text>
+    <rect x="720" y="20" width="130" height="64" rx="6" fill="#FFF7E6" stroke="#BF9000"/>
+    <text x="785" y="40" font-weight="700" fill="#1A1A1A">Regla 5</text><text x="785" y="57" fill="#1A1A1A">¿Sin evidencia</text><text x="785" y="73" fill="#1A1A1A">o declaración?</text>
+    <rect x="860" y="20" width="130" height="64" rx="6" fill="#E2F0D9" stroke="#548235"/>
+    <text x="925" y="40" font-weight="700" fill="#1A1A1A">Regla 6</text><text x="925" y="57" fill="#1A1A1A">¿Cumple, vigente</text><text x="925" y="73" fill="#1A1A1A">o por revalidar?</text>
+
+    <rect x="160" y="125" width="130" height="54" rx="6" fill="#F2F2F2" stroke="#7F7F7F" stroke-dasharray="6 4"/>
+    <text x="225" y="148" fill="#1A1A1A">Sin propuesta: falta X</text><text x="225" y="165" fill="#1A1A1A">(≤ 5 días hábiles)</text>
+    <rect x="300" y="125" width="130" height="54" rx="6" fill="#FFF" stroke="#1F3864"/>
+    <text x="365" y="148" fill="#1A1A1A">Esperar al docente</text><text x="365" y="165" fill="#1A1A1A">(misma espera)</text>
+    <rect x="440" y="125" width="130" height="54" rx="6" fill="#FBE5D6" stroke="#C55A11"/>
+    <text x="505" y="148" fill="#1A1A1A">Acompañar primero</text><text x="505" y="165" fill="#1A1A1A">el prerrequisito</text>
+    <rect x="580" y="125" width="130" height="54" rx="6" fill="#FBE5D6" stroke="#C55A11"/>
+    <text x="645" y="148" fill="#1A1A1A">Acompañar</text><text x="645" y="165" fill="#1A1A1A">la capacidad</text>
+    <rect x="720" y="125" width="130" height="54" rx="6" fill="#F2F2F2" stroke="#7F7F7F" stroke-dasharray="6 4"/>
+    <text x="785" y="148" fill="#1A1A1A">Sin propuesta:</text><text x="785" y="165" fill="#1A1A1A">falta evaluar</text>
+    <rect x="860" y="125" width="130" height="54" rx="6" fill="#FFF" stroke="#548235"/>
+    <text x="925" y="148" fill="#1A1A1A">Sin acción</text><text x="925" y="165" fill="#1A1A1A">(evidencia cumple)</text>
+
+    <rect x="160" y="226" width="830" height="56" rx="6" fill="#1F3864"/>
+    <text x="575" y="249" font-weight="700" fill="#FFF">El coordinador decide y registra: propuesta, regla, datos usados y motivo si la rechaza</text>
+    <text x="575" y="268" fill="#FFF">La propuesta no cambia el estado de la capacidad, no la ve el estudiante y no se ejecuta sola</text>
+  </g>
+
+  <g stroke="#1F3864" stroke-width="1.8" fill="none">
+    <line x1="135" y1="52" x2="158" y2="52" marker-end="url(#a)"/>
+    <line x1="290" y1="52" x2="298" y2="52" marker-end="url(#a)"/>
+    <line x1="430" y1="52" x2="438" y2="52" marker-end="url(#a)"/>
+    <line x1="570" y1="52" x2="578" y2="52" marker-end="url(#a)"/>
+    <line x1="710" y1="52" x2="718" y2="52" marker-end="url(#a)"/>
+    <line x1="850" y1="52" x2="858" y2="52" marker-end="url(#a)"/>
+    <line x1="225" y1="84" x2="225" y2="123" marker-end="url(#a)"/>
+    <line x1="365" y1="84" x2="365" y2="123" marker-end="url(#a)"/>
+    <line x1="505" y1="84" x2="505" y2="123" marker-end="url(#a)"/>
+    <line x1="645" y1="84" x2="645" y2="123" marker-end="url(#a)"/>
+    <line x1="785" y1="84" x2="785" y2="123" marker-end="url(#a)"/>
+    <line x1="925" y1="84" x2="925" y2="123" marker-end="url(#a)"/>
+    <line x1="225" y1="179" x2="225" y2="224" marker-end="url(#a)"/>
+    <line x1="365" y1="179" x2="365" y2="224" marker-end="url(#a)"/>
+    <line x1="505" y1="179" x2="505" y2="224" marker-end="url(#a)"/>
+    <line x1="645" y1="179" x2="645" y2="224" marker-end="url(#a)"/>
+    <line x1="785" y1="179" x2="785" y2="224" marker-end="url(#a)"/>
+    <line x1="925" y1="179" x2="925" y2="224" marker-end="url(#a)"/>
+  </g>
+  <g font-size="11" fill="#1F3864">
+    <text x="232" y="106">sí</text><text x="372" y="106">sí</text><text x="512" y="106">sí</text><text x="652" y="106">sí</text><text x="792" y="106">sí</text><text x="932" y="106">sí</text>
+    <text x="72" y="104" text-anchor="middle">«no»: sigue a la</text><text x="72" y="118" text-anchor="middle">regla siguiente →</text><text x="72" y="146" text-anchor="middle">Ninguna se cumple:</text><text x="72" y="160" text-anchor="middle">«sin propuesta:</text><text x="72" y="174" text-anchor="middle">estado no previsto»</text>
+  </g>
+</svg>

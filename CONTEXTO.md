@@ -2,7 +2,7 @@
 
 Qué es el producto y qué decidimos hasta ahora. Leer antes de empezar cualquier hito: el dossier es uno solo y cada hito hereda los anteriores. Si un hito cambia algo de esta página, se actualiza esta página en el mismo commit.
 
-Última actualización: H09 (07/12/2026).
+Última actualización: H10 (09/12/2026).
 
 ## 1. Producto en una línea
 
@@ -29,6 +29,7 @@ CGE permite que un **coordinador académico** consulte qué capacidades demostr�
 | D-007 | H07 | SQL con lote nocturno idempotente para la lista de registros evaluados del ancla (IDs y fechas, sin notas). Se descarta la plataforma distribuida: cuesta más y no mejora la frescura, que limita el origen | El lote tarda más de 60 min dos veces seguidas (evaluar distribución); se necesita frescura menor a 4 h y hay exportación horaria (mismo SQL, cada hora); la cola de registros sin vínculo crece dos semanas seguidas (revisar D-002) |
 | D-008 | H08 | Provisional. Vista SQL de cobertura por modalidad, sin minería ni otro DW. Con muchos ausentes no se recorta ni se refuerza una modalidad: primero se completa el registro | Después de revisar, los insuficientes superan el 50 % de los elegibles, o el máximo de una modalidad queda por debajo del mínimo de la otra (diferencia a investigar, no causa) |
 | D-009 | H09 | Provisional. Al corte, la dirección autoriza bloques de tiempo docente (50 min = 10 casos) para completar registros: uno por docente como máximo, si tiene 7 o más ausentes sin revisar por encima de su base de 10. Lo que queda sigue ausente y va primero en el corte siguiente | Un caso lleva 10 min o más, los docentes no usan el tiempo en dos cortes seguidos, o la dirección cambia los pesos (9 UM por caso sin resolver, 3 por lugar ocioso) |
+| D-010 | H10 | Provisional. En cada consulta, CGE propone al coordinador qué hacer con un estudiante en una capacidad con 6 reglas fijas en orden (sin IA); el coordinador decide y registra la propuesta, la regla y el motivo si la rechaza | Una regla con 10 propuestas o más tiene más del 20 % rechazadas por el mismo motivo, o la tabla de 20 casos sintéticos no coincide; el catálogo tiene varios niveles y hace falta la cadena completa (consulta recursiva) |
 
 ## 4. Invariantes: lo que ningún hito puede romper
 
@@ -45,6 +46,7 @@ CGE permite que un **coordinador académico** consulte qué capacidades demostr�
 - Consulta: `VIGENTE` (evidencia que cumple el criterio, dentro de 30 días) · `INSUFICIENTE` · `SIN_EVIDENCIA` · `REQUIERE_REVALIDACIÓN`, con motivo: plazo (más de 30 días; meta hipotética) o «cambió en el origen el DD/MM» (H07).
 - Pedido de revalidación (H03): `REVALIDACIÓN_PEDIDA` → `VIGENTE` (docente confirma) / `OBSERVADA` (docente corrige) / `REVALIDACIÓN_VENCIDA` (5 días hábiles sin respuesta, se deriva a coordinación).
 - Si la consulta no puede completarse: «consulta no completada». Si el origen no resuelve una referencia: «referencia no verificable».
+- Propuestas al coordinador (H10): no son estados ni cambian el estado de la capacidad. Regla 1 «sin propuesta: falta X» (consulta no completada, lote sin conciliar, catálogo sin versión —se valida sin ciclos al versionarse— o referencia no verificable) · 2 «esperar al docente» (registro sin vincular o cambio en el origen, en la capacidad o en un prerrequisito directo; CGE avisa al docente) · 3 «acompañar primero el prerrequisito» (insuficiente aquí y en un prerrequisito directo) · 4 «acompañar la capacidad» (insuficiente, aunque tenga más de 30 días) · 5 «sin propuesta: falta evaluar» (SIN_EVIDENCIA o declaración; lo cubre la alerta de registro) · 6 «sin acción» (evidencia que cumple) · otro caso: «sin propuesta: estado no previsto». Insuficiente = tiene resultado y ninguno cumple (H08). Espera máxima por el lote y la regla 2: 5 días hábiles en total (SUPUESTO); vencida, o con REVALIDACIÓN_VENCIDA, siguen las reglas siguientes con aviso. La referencia la corrige el docente; los cambios de reglas los aprueba la dirección académica. El estudiante no ve las propuestas; en modo esencial el lote suspendido no activa la regla 1 y la espera se congela.
 - Estados nuevos: solo si se declaran explícitamente en el hito y se agregan acá.
 
 ## 6. Arquitectura vigente (H02 + H04)
@@ -83,4 +85,5 @@ CGE permite que un **coordinador académico** consulte qué capacidades demostr�
 - Apache Beam Programming Guide, §3.2.5 Size and boundedness (consultada 07/12/2026) — H07.
 - NIST/SEMATECH, e-Handbook of Statistical Methods, §7.1.6 What are outliers in the data? (consultada 07/12/2026) — H08.
 - Google, Get Started with OR-Tools for Python, What is an optimization problem? (consultada 07/12/2026) — H09.
+- Unión Europea, Reglamento (UE) 2024/1689 de inteligencia artificial, considerando 12 y anexo III, punto 3 (13/06/2024; consultado 09/12/2026) — H10. Contraste: no rige en Argentina.
 - NIST SP 800-145 (septiembre 2011) y AWS Shared Responsibility Model — referencias de la clase 02.
