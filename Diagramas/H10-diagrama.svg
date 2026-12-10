@@ -22,7 +22,7 @@
     <text x="925" y="40" font-weight="700" fill="#1A1A1A">Regla 6</text><text x="925" y="57" fill="#1A1A1A">¿Cumple, vigente</text><text x="925" y="73" fill="#1A1A1A">o por revalidar?</text>
 
     <rect x="160" y="125" width="130" height="54" rx="6" fill="#F2F2F2" stroke="#7F7F7F" stroke-dasharray="6 4"/>
-    <text x="225" y="148" fill="#1A1A1A">Sin propuesta: falta X</text><text x="225" y="165" fill="#1A1A1A">(≤ 5 días hábiles)</text>
+    <text x="225" y="148" fill="#1A1A1A">Sin propuesta: falta X</text><text x="225" y="165" fill="#1A1A1A">(tope: 7 días hábiles)</text>
     <rect x="300" y="125" width="130" height="54" rx="6" fill="#FFF" stroke="#1F3864"/>
     <text x="365" y="148" fill="#1A1A1A">Esperar al docente</text><text x="365" y="165" fill="#1A1A1A">(misma espera)</text>
     <rect x="440" y="125" width="130" height="54" rx="6" fill="#FBE5D6" stroke="#C55A11"/>
