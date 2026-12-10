@@ -2,7 +2,7 @@
 
 Qué es el producto y qué decidimos hasta ahora. Leer antes de empezar cualquier hito: el dossier es uno solo y cada hito hereda los anteriores. Si un hito cambia algo de esta página, se actualiza esta página en el mismo commit.
 
-Última actualización: H14 (10/12/2026).
+Última actualización: H15 (10/12/2026).
 
 ## 1. Producto en una línea
 
@@ -34,6 +34,7 @@ CGE permite que un **coordinador académico** consulte qué capacidades demostr�
 | D-012 | H12 | Provisional. El ciclo diario del ancla (lote, cuarentena, regla o sugeridor, avisos, confirmación docente, propuesta) se coordina con un flujo fijo y un orquestador, sin agentes. Solo el servicio de catálogo y vínculos confirma, y después de persistir, con clave idempotente; un aviso diario por docente a las 07:30, con plantilla fija y solo IDs y cantidades | Aparece un paso que no puede escribirse de antemano, la mediana de días en cuarentena no baja después de dos meses con avisos, o hay una operación duplicada |
 | D-013 | H13 | Provisional. No se incorpora IoT: ninguna decisión de CGE cambia con un dato físico que la fuente existente no tenga (presencia o uso no son dominio; quién rindió ya está en el origen y en el acta cerrada). Se suma un **borrador local** en el navegador para cortes breves de red: guarda IDs, versión, resultado y clave idempotente (nunca la nota), se reenvía al servicio de catálogo y vínculos al volver la red y solo hay acuse con persistencia; no se ofrece en modo esencial | Una capacidad exige una medición física de un instrumento (se integra como otro sistema de origen, con exportación con versión y validación docente); la carga de actas supera 1 h por docente por mes; la cobertura presencial sigue debajo del 80 % después de dos cortes con bloques (D-009); el ensayo de corte de 20 min pierde o duplica vínculos |
 | D-014 | H14 | Provisional. Acceso por identidad y rol, no por dueño del equipo: portal con MFA para todos y autorización en el servidor; tokens de 15 min, sesión cerrada a los 30 min sin actividad y cada escritura verifica que la sesión siga activa. El docente se reautentica al acumular 20 validaciones o con MFA de más de 8 h. Exportar solo desde equipos institucionales administrados (certificado de cliente); sin MDM en equipos personales. Ante pérdida: revocar sesiones y segundo factor, acceso denegado verificado en ≤ 15 min; decisiones del coordinador provisionales hasta que las reconfirma; vínculos del docente a REQUIERE_REVALIDACIÓN por «sesión comprometida». La revocación sigue en modo esencial. Costo de la institución: USD 83/mes + 375 iniciales | Aparece una operación que exija datos en el equipo más allá del borrador de H13; la institución exige MDM para cualquier acceso; el ensayo de pérdida supera los 15 min |
+| D-015 | H15 | Provisional. Capacitación previa al piloto para leer estados y elegir la propuesta de D-010: modo práctica 2D en la misma aplicación web (casos sintéticos del banco de D-010, sin guardar respuestas) más un video breve con subtítulos; se descartan RA y RV (no hay objeto físico ni espacio que registrar; cámara y visor no garantizados) y no aplica gemelo digital. Prueba en dos tandas de 10 casos nuevos por persona (después del video y después de la práctica); solo conteos de aciertos y de lecturas de «sin evidencia» como «no domina», sin identificar a nadie. Meta: ≥ 90 % y cero lecturas erróneas; si la segunda tanda no supera a la primera por 10 puntos, queda solo el video. Alternativa equivalente: guía imprimible. Se suspende en modo esencial. La auditoría mensual de D-003 suma contar decisiones con un estado mal leído | Aparece una tarea de CGE ligada a un objeto o espacio físico; la auditoría de los dos primeros meses del piloto muestra decisiones con un estado mal leído |
 
 ## 4. Invariantes: lo que ningún hito puede romper
 
@@ -82,6 +83,7 @@ CGE permite que un **coordinador académico** consulte qué capacidades demostr�
 - Seis docentes con base de 10 casos en 5 días hábiles, un docente por comisión, y pesos de 45, 9 y 3 UM. Se miden en el primer corte: minutos y casos resueltos, con y sin bloque (H09).
 - El origen exporta títulos y descripciones con texto suficiente; perfil de 60 capacidades; 150 actividades por cuatrimestre en el piloto; 3 min por asociación a mano y 1 min con sugerencias; el catálogo asigna capacidades a cada materia; metas de adopción: acierto de la primera ≥ 70 % (sobre todas las actividades, abstenerse no acierta), 15 puntos sobre la regla y abstención ≤ 30 % en cada modalidad (H11).
 - 60 docentes, 8 coordinadores y 3 de dirección; 2 equipos institucionales administrados a USD 4/mes; soporte a USD 25/h (10 h/mes con MDM para todos, 3 h con la política elegida); 15 llaves FIDO2 a USD 25; registro de accesos 90 días; reautenticación a las 8 h; revisión posterior a una pérdida en 1 día hábil (H14).
+- 2 coordinadores en la carrera piloto; 68 docentes y coordinadores a escala del instituto; costos de comparación: video USD 400, 2D 1.200, RA 2.400, RV 4.000 + 5 visores × 350; 30 min por persona de capacitación (H15).
 
 ## 8. Fuentes primarias ya usadas
 
@@ -98,4 +100,5 @@ CGE permite que un **coordinador académico** consulte qué capacidades demostr�
 - OWASP GenAI Security Project, Top 10 for LLM Applications, «LLM06:2025 Excessive Agency» (consultada 09/12/2026) — H12.
 - NIST, NISTIR 8259A, IoT Device Cybersecurity Capability Core Baseline, tabla 1 (mayo 2020; consultada 10/12/2026) — H13.
 - NIST SP 800-207, Zero Trust Architecture (agosto 2020; consultada 10/12/2026) — H14.
+- W3C, WebXR Device API, Candidate Recommendation Draft (04/12/2026; consultada 10/12/2026) — H15.
 - NIST SP 800-145 (septiembre 2011) y AWS Shared Responsibility Model — referencias de la clase 02.
