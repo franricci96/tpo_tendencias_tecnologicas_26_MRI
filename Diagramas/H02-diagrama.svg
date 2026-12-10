@@ -25,7 +25,7 @@
   <!-- nodes -->
   <g font-size="13" fill="#1A1A1A">
     <rect x="45" y="60" width="290" height="58" rx="6" fill="#FFFFFF" stroke="#595959"/>
-    <text x="190" y="84" text-anchor="middle" font-weight="700">[2] Sistema origen (LMS/SiMS/planillas)</text>
+    <text x="190" y="84" text-anchor="middle" font-weight="700">[2] Sistema origen (LMS/SiMS/actas)</text>
     <text x="190" y="104" text-anchor="middle">dueño del registro de evaluación</text>
 
     <rect x="45" y="200" width="290" height="44" rx="6" fill="#FFFFFF" stroke="#595959"/>
@@ -33,6 +33,10 @@
 
     <rect x="45" y="370" width="290" height="44" rx="6" fill="#FFFFFF" stroke="#595959"/>
     <text x="190" y="397" text-anchor="middle" font-weight="700">[4] Coordinador + PC/navegador</text>
+
+    <rect x="640" y="60" width="325" height="58" rx="6" fill="#FFFFFF" stroke="#1F3864" stroke-width="2"/>
+    <text x="802" y="84" text-anchor="middle" font-weight="700">[9] Control de cambios</text>
+    <text x="802" y="104" text-anchor="middle">compara versiones cada día</text>
 
     <rect x="640" y="190" width="325" height="58" rx="6" fill="#FFFFFF" stroke="#1F3864"/>
     <text x="802" y="214" text-anchor="middle" font-weight="700">[5] Acceso con rol</text>
@@ -43,7 +47,7 @@
 
     <rect x="615" y="505" width="180" height="74" rx="6" fill="#FFFFFF" stroke="#1F3864"/>
     <text x="705" y="527" text-anchor="middle" font-weight="700">[7] Registro de vínculos</text>
-    <text x="705" y="546" text-anchor="middle" font-size="12">referencia, resultado,</text>
+    <text x="705" y="546" text-anchor="middle" font-size="12">referencia, versión, resultado,</text>
     <text x="705" y="563" text-anchor="middle" font-size="12">fecha, responsable</text>
 
     <rect x="810" y="505" width="180" height="74" rx="6" fill="#FFFFFF" stroke="#1F3864"/>
@@ -55,6 +59,8 @@
   <!-- edges -->
   <g stroke="#1F3864" stroke-width="1.8" fill="none">
     <line x1="190" y1="118" x2="190" y2="198" marker-end="url(#a)"/>
+    <line x1="335" y1="80" x2="638" y2="80" marker-end="url(#a)"/>
+    <polyline points="640,108 625,108 625,503" marker-end="url(#a)"/>
     <line x1="335" y1="222" x2="638" y2="212" marker-end="url(#a)"/>
     <line x1="335" y1="384" x2="638" y2="232" marker-end="url(#a)"/>
     <line x1="802" y1="248" x2="802" y2="358" marker-end="url(#a)"/>
@@ -68,8 +74,9 @@
 
   <!-- edge labels -->
   <g font-size="12" fill="#1F3864">
-    <text x="198" y="155">ID o enlace del registro</text>
-    <text x="198" y="171">+ resultado</text>
+    <text x="198" y="163">registro a vincular</text>
+    <text x="487" y="70" text-anchor="middle">exportación diaria: ID + versión, sin notas</text>
+    <text x="617" y="318" text-anchor="middle" transform="rotate(-90 617 318)">marca vínculos con cambio</text>
     <text x="480" y="208" text-anchor="middle" font-weight="700">C1: vínculo (HTTPS)</text>
     <text x="490" y="292" text-anchor="middle" font-weight="700" transform="rotate(-26.6 490 292)">C2: consulta (HTTPS)</text>
     <text x="812" y="300">pedido autenticado</text>
@@ -78,7 +85,7 @@
     <text x="905" y="470">lee</text>
   </g>
   <g font-size="12" fill="#595959">
-    <text x="480" y="376" text-anchor="middle">estados, fechas</text>
+    <text x="480" y="376" text-anchor="middle">estados, verificación</text>
     <text x="480" y="392" text-anchor="middle">y prerrequisitos</text>
     <text x="17" y="240" text-anchor="middle" transform="rotate(-90 17 240)">abre la referencia para verificar</text>
   </g>
