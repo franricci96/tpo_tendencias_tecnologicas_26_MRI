@@ -67,6 +67,6 @@
     <text x="238" y="105" text-anchor="end">pausa e</text><text x="238" y="118" text-anchor="end">interruptor</text>
     <text x="486" y="96" text-anchor="end">revisa y detiene</text>
     <text x="118" y="98" text-anchor="end">registro</text>
-    <text x="515" y="219" text-anchor="middle" fill="#1F3864">asociación confirmada: reprocesar cuarentena</text>
+    <text x="515" y="219" text-anchor="middle" fill="#1F3864">evento en la misma transacción + conciliación cada 15 min</text>
   </g>
 </svg>
