@@ -21,7 +21,7 @@
     <rect x="30" y="50" width="250" height="48" rx="6" fill="#FFF" stroke="#595959"/>
     <text x="155" y="71" font-weight="700">Docente / coordinador</text><text x="155" y="88">+ navegador</text>
     <rect x="30" y="185" width="250" height="48" rx="6" fill="#FFF" stroke="#595959"/>
-    <text x="155" y="206" font-weight="700">Sistema origen</text><text x="155" y="223">(sin API confirmada)</text>
+    <text x="155" y="206" font-weight="700">Sistema origen</text><text x="155" y="223">(exportación diaria con versión)</text>
 
     <rect x="30" y="315" width="250" height="40" rx="6" fill="#FFF" stroke="#595959"/>
     <text x="155" y="340" font-weight="700">Usuarios + navegador</text>
@@ -42,10 +42,12 @@
     <rect x="580" y="320" width="150" height="56" rx="6" fill="#FFF" stroke="#1F3864"/>
     <text x="655" y="343" font-weight="700">Conector API B</text><text x="655" y="361">(solo lectura)</text>
 
-    <rect x="580" y="460" width="150" height="50" rx="6" fill="#FFF" stroke="#BF9000"/>
-    <text x="655" y="490" font-weight="700">Base B</text>
-    <rect x="820" y="460" width="150" height="50" rx="6" fill="#FFF" stroke="#BF9000"/>
-    <text x="895" y="490" font-weight="700">Base ancla</text>
+    <rect x="565" y="450" width="420" height="96" rx="8" fill="#FFF2CC" stroke="#BF9000" stroke-dasharray="6 4"/>
+    <text x="775" y="539" font-size="11.5" fill="#7F6000">Instancia gestionada compartida (cómputo compartido, cuotas por base)</text>
+    <rect x="580" y="460" width="150" height="56" rx="6" fill="#FFF" stroke="#BF9000"/>
+    <text x="655" y="482" font-weight="700">Base lógica B</text><text x="655" y="500" font-size="11">credencial y backup propios</text>
+    <rect x="820" y="460" width="150" height="56" rx="6" fill="#FFF" stroke="#BF9000"/>
+    <text x="895" y="482" font-weight="700">Base lógica ancla</text><text x="895" y="500" font-size="11">credencial y backup propios</text>
   </g>
 
   <g stroke="#1F3864" stroke-width="1.8" fill="none">
@@ -58,6 +60,7 @@
     <line x1="905" y1="256" x2="905" y2="458" marker-end="url(#a)"/>
     <line x1="655" y1="376" x2="655" y2="458" marker-end="url(#a)"/>
     <polyline points="580,360 545,360 545,499 282,499" marker-end="url(#a)"/>
+    <polyline points="280,192 345,192 345,172 820,172 820,198" marker-end="url(#a)"/>
   </g>
   <g stroke="#7F7F7F" stroke-width="1.8" fill="none" stroke-dasharray="7 4">
     <polyline points="280,410 560,410 560,270 600,270 600,258" marker-end="url(#g)"/>
@@ -69,6 +72,7 @@
     <text x="338" y="300">HTTPS +</text><text x="338" y="314">token federado</text>
     <text x="770" y="300" text-anchor="end">solo su tenant</text><text x="649" y="432" text-anchor="end">propuestas a</text><text x="649" y="446" text-anchor="end">validar (docente)</text>
     <text x="912" y="330">solo su tenant</text>
+    <text x="560" y="166" text-anchor="middle">IDs + versión, cada día</text>
     <text x="365" y="474">lectura versionada,</text><text x="365" y="489">reintento idempotente</text>
   </g>
   <g font-size="11.5" fill="#595959">
