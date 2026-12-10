@@ -22,19 +22,21 @@ tools/           scripts para generar el Word y el PDF
 
 | Hito | Tema | Entrega | Estado |
 | --- | --- | --- | --- |
-| H01 | Ficha de Oportunidad (D-001) | 05/12 09:00 | Entregado; v2 en el repo con la devolución docente (no se reentrega; el Word y el PDF siguen siendo los entregados) |
-| H02 | Mapa de integración (D-002) | 05/12 09:00 | Entregado |
-| H03 | Experiencia y transformación (D-003) | 05/12 09:00 | Entregado |
-| H04 | Decisión Cloud (D-004) | Clase 02 (05/12) | Listo; corregido tras revisión de Juan Manuel |
-| H05 | Capacidad y continuidad (D-005) | A confirmar (clase 02) | Listo |
-| H06 | Ficha BI (D-006) | A confirmar (clase 02) | Listo |
-| H07 | Plataforma y flujo de datos (D-007) | A confirmar (clase 03) | Listo |
-| H08 | EDA, DW y señal accionable (D-008) | A confirmar (clase 03) | Listo |
-| H09 | Analítica para cambiar una decisión (D-009) | A confirmar (clase 03) | Listo |
+| H01 | Ficha de Oportunidad (D-001) | 05/12 09:00 | Entregado; v2 en el repo con la devolución docente |
+| H02 | Mapa de integración (D-002) | 05/12 09:00 | Entregado; v2 en el repo con la devolución docente |
+| H03 | Experiencia y transformación (D-003) | 05/12 09:00 | Entregado; v2 en el repo con la devolución docente |
+| H04 | Decisión Cloud (D-004) | Clase 02 (05/12) | Entregado; v2 en el repo con la devolución docente |
+| H05 | Capacidad y continuidad (D-005) | Clase 02 | Entregado; v2 en el repo con la devolución docente |
+| H06 | Ficha BI (D-006) | Clase 02 | Entregado; v2 en el repo con la devolución docente |
+| H07 | Plataforma y flujo de datos (D-007) | Clase 03 | Entregado; v2 en el repo con la devolución docente |
+| H08 | EDA, DW y señal accionable (D-008) | Clase 03 | Entregado; v2 en el repo con la devolución docente |
+| H09 | Analítica para cambiar una decisión (D-009) | Clase 03 | Entregado; v2 en el repo con la devolución docente |
 | H10 | Una decisión explicable (D-010) | A confirmar (clase 04) | Listo |
 | H11 | Una capacidad inteligente (D-011) | A confirmar (clase 04) | Listo |
 | H12 | Arquitectura de coordinación (D-012) | A confirmar (clase 04) | Listo |
 | H13–H16 | — | — | Pendiente de guía |
+
+**v2:** versión del `.md` que responde la devolución docente. Queda solo en el repo, no se reentrega: el Word y el PDF de `Entregas/` siguen siendo los que se entregaron. CONTEXTO.md ya refleja las decisiones de las v2.
 
 Actualizar esta tabla en cada entrega.
 
