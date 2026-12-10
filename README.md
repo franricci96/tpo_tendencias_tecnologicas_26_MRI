@@ -22,7 +22,7 @@ tools/           scripts para generar el Word y el PDF
 
 | Hito | Tema | Entrega | Estado |
 | --- | --- | --- | --- |
-| H01 | Ficha de Oportunidad (D-001) | 05/12 09:00 | Entregado |
+| H01 | Ficha de Oportunidad (D-001) | 05/12 09:00 | Entregado; v2 en el repo con la devolución docente (no se reentrega; el Word y el PDF siguen siendo los entregados) |
 | H02 | Mapa de integración (D-002) | 05/12 09:00 | Entregado |
 | H03 | Experiencia y transformación (D-003) | 05/12 09:00 | Entregado |
 | H04 | Decisión Cloud (D-004) | Clase 02 (05/12) | Listo; corregido tras revisión de Juan Manuel |
