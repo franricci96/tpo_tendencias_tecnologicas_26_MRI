@@ -31,13 +31,13 @@ tools/           scripts para generar el Word y el PDF
 | H07 | Plataforma y flujo de datos (D-007) | Clase 03 | Entregado; v2 en el repo con la devolución docente |
 | H08 | EDA, DW y señal accionable (D-008) | Clase 03 | Entregado; v2 en el repo con la devolución docente |
 | H09 | Analítica para cambiar una decisión (D-009) | Clase 03 | Entregado; v2 en el repo con la devolución docente |
-| H10 | Una decisión explicable (D-010) | A confirmar (clase 04) | Listo |
-| H11 | Una capacidad inteligente (D-011) | A confirmar (clase 04) | Listo |
-| H12 | Arquitectura de coordinación (D-012) | A confirmar (clase 04) | Listo |
-| H13 | Arquitectura IoT: decidir si conectar (D-013) | A confirmar (clase 05) | Listo |
-| H14 | BYOD: acceso proporcional y seguro (D-014) | A confirmar (clase 05) | Listo |
-| H15 | Experiencia inmersiva: elegir por valor (D-015) | A confirmar (clase 05) | Listo |
-| H16 | Síntesis ejecutiva y adopción (D-016) | A confirmar (clase 05) | Listo |
+| H10 | Una decisión explicable (D-010) | A confirmar (clase 04) | Entregado; v2 en el repo con la devolución docente |
+| H11 | Una capacidad inteligente (D-011) | A confirmar (clase 04) | Entregado; v2 en el repo con la devolución docente |
+| H12 | Arquitectura de coordinación (D-012) | A confirmar (clase 04) | Entregado; v2 en el repo con la devolución docente |
+| H13 | Arquitectura IoT: decidir si conectar (D-013) | A confirmar (clase 05) | Entregado; v2 en el repo con la devolución docente |
+| H14 | BYOD: acceso proporcional y seguro (D-014) | A confirmar (clase 05) | Entregado |
+| H15 | Experiencia inmersiva: elegir por valor (D-015) | A confirmar (clase 05) | Entregado |
+| H16 | Síntesis ejecutiva y adopción (D-016) | A confirmar (clase 05) | Entregado |
 
 **v2:** versión del `.md` que responde la devolución docente. Queda solo en el repo, no se reentrega: el Word y el PDF de `Entregas/` siguen siendo los que se entregaron. CONTEXTO.md ya refleja las decisiones de las v2.
 
