@@ -37,7 +37,7 @@ tools/           scripts para generar el Word y el PDF
 | H13 | Arquitectura IoT: decidir si conectar (D-013) | A confirmar (clase 05) | Listo |
 | H14 | BYOD: acceso proporcional y seguro (D-014) | A confirmar (clase 05) | Listo |
 | H15 | Experiencia inmersiva: elegir por valor (D-015) | A confirmar (clase 05) | Listo |
-| H16 | — | — | Pendiente de guía |
+| H16 | Síntesis ejecutiva y adopción (D-016) | A confirmar (clase 05) | Listo |
 
 **v2:** versión del `.md` que responde la devolución docente. Queda solo en el repo, no se reentrega: el Word y el PDF de `Entregas/` siguen siendo los que se entregaron. CONTEXTO.md ya refleja las decisiones de las v2.
 
