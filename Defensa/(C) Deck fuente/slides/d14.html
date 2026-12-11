@@ -1,16 +1,17 @@
 <section id="d14" lang="es" data-transition="fade">
-<p class="eyebrow">El ciclo de cada noche</p>
-<h2 class="t">Cada noche, la información queda lista a las 8:00</h2>
-<div class="tl-row" style="margin-top:8px;align-items:flex-start;gap:16px;">
-<div class="col rise d1" style="gap:16px;"><div class="ico none"><x-icon name="PaperPlane"></x-icon></div><div class="tl-dot on"><p class="h">01:00</p><p class="small">El instituto exporta: CSV + manifiesto</p></div></div>
-<div class="col rise d2" style="gap:16px;"><div class="ico none"><x-icon name="Verified"></x-icon></div><div class="tl-dot on"><p class="h">02:00</p><p class="small">Validación y deduplicado</p></div></div>
-<div class="col rise d3" style="gap:16px;"><div class="ico none"><x-icon name="Settings"></x-icon></div><div class="tl-dot on"><p class="h">02:00+</p><p class="small">Curados o cuarentena; regla o sugeridor</p></div></div>
-<div class="col rise d4" style="gap:16px;"><div class="ico none"><x-icon name="Chat"></x-icon></div><div class="tl-dot on"><p class="h">07:30</p><p class="small">Un aviso por docente: solo IDs</p></div></div>
-<div class="col rise d5" style="gap:16px;"><div class="ico" style="background:var(--good-fill);"><x-icon name="CheckCircle" style="color:#FFFFFF;"></x-icon></div><div class="tl-dot on"><p class="h">08:00</p><p class="small">Vista lista para el coordinador</p></div></div>
+<p class="eyebrow">Datos e integración</p>
+<p class="aud">Para: CIO</p>
+<h2 class="t">El ciclo de procesamiento nocturno</h2>
+<div class="tl-row" style="margin-top:8px;align-items:stretch;gap:20px;flex:1;">
+<div class="col rise d1" style="gap:20px;justify-content:center;"><div class="ico lg none"><x-icon name="PaperPlane"></x-icon></div><div class="tl-dot on"><p class="h">01:00</p><p class="small">El instituto exporta: CSV + manifiesto</p></div></div>
+<div class="col rise d2" style="gap:20px;justify-content:center;"><div class="ico lg none"><x-icon name="Verified"></x-icon></div><div class="tl-dot on"><p class="h">02:00</p><p class="small">Validación y deduplicado</p></div></div>
+<div class="col rise d3" style="gap:20px;justify-content:center;"><div class="ico lg none"><x-icon name="Settings"></x-icon></div><div class="tl-dot on"><p class="h">02:00+</p><p class="small">Curados o cuarentena; regla o sugeridor</p></div></div>
+<div class="col rise d4" style="gap:20px;justify-content:center;"><div class="ico lg none"><x-icon name="Chat"></x-icon></div><div class="tl-dot on"><p class="h">07:30</p><p class="small">Un aviso por docente: solo IDs</p></div></div>
+<div class="col rise d5" style="gap:20px;justify-content:center;"><div class="ico lg" style="background:var(--good-fill);"><x-icon name="CheckCircle" style="color:#FFFFFF;"></x-icon></div><div class="tl-dot on"><p class="h">08:00</p><p class="small">Vista lista para el coordinador</p></div></div>
 </div>
-<div class="row" style="margin-top:56px;gap:40px;">
-<div class="card wait" style="flex:1.2;flex-direction:row;align-items:center;gap:24px;"><div class="ico wait" style="background:#FFFFFF;"><x-icon name="Warning"></x-icon></div><div><h3>Si un lote falta o no cuadra</h3><p class="body">No se publica: «falta el lote del DD/MM»</p></div></div>
-<div class="card" style="flex:1;flex-direction:row;align-items:center;gap:24px;"><div class="ico navy"><x-icon name="Database"></x-icon></div><div><h3>SQL, no distribuido</h3><p class="body"><span class="mono">USD 30</span> vs <span class="mono">320</span> por mes</p></div></div>
+<div class="row" style="margin-top:40px;gap:40px;">
+<div class="card wait" style="flex:1.2;flex-direction:row;align-items:center;gap:24px;padding:36px 40px;"><div class="ico wait" style="background:#FFFFFF;"><x-icon name="Warning"></x-icon></div><div><h3>Si un lote falta o no cuadra</h3><p class="body">No se publica: «falta el lote del DD/MM»</p></div></div>
+<div class="card" style="flex:1;flex-direction:row;align-items:center;gap:24px;padding:36px 40px;"><div class="ico navy"><x-icon name="Database"></x-icon></div><div><h3>SQL, no distribuido</h3><p class="body"><span class="mono">USD 30</span> vs <span class="mono">320</span> por mes</p></div></div>
 </div>
 <div class="foot"><p class="lbl">Costos didácticos del curso · volúmenes SUPUESTOS</p><p class="code">R07 · R12</p></div>
 <aside>Franco (1:45). Abre la parte técnica respondiendo la pregunta del separador: «Porque cada noche CGE espera un lote con manifiesto, y si no llega o no cuadra, no lo publica como completo». Mensaje completo: Cada noche, un flujo fijo deja la información lista a las 8 de la mañana. 01:00 el instituto exporta CSV más manifiesto. 02:00 validación y deduplicado. Después, curados o cuarentena, si una actividad no tiene capacidad, y la regla o el sugeridor. 07:30 un aviso por docente, solo IDs y cantidades. 08:00 vista lista para el coordinador. Si un lote falta o no cuadra, no se publica, se avisa «falta el lote del DD/MM» y se reclama. Así es como CGE sabe que falta el lote del 08/12: el manifiesto no cuadra y no se publica como completo. Usamos SQL y no una plataforma distribuida: el lote nocturno cuesta USD 30 por mes contra USD 320; la frescura la limita el origen, no la plataforma.</aside>

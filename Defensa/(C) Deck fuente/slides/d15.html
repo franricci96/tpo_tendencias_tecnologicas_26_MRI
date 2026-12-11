@@ -1,15 +1,16 @@
 <section id="d15" lang="es" data-transition="fade">
-<p class="eyebrow">Guardado no es terminado</p>
-<h2 class="t">Guardado no es terminado: CGE lo controla solo</h2>
-<div class="row" style="gap:40px;align-items:center;">
-<div class="screen" style="flex:1;"><p class="bar">Pantalla del docente</p><p class="body" style="color:#0B1F3A;">Asociación guardada</p><div class="res wait" style="align-self:flex-start;"><x-icon name="Clock"></x-icon><p>Liberados: 0 de 6 · en proceso</p></div></div>
+<p class="eyebrow">Datos e integración</p>
+<p class="aud">Para: CIO · CTO</p>
+<h2 class="t">Control de procesos incompletos</h2>
+<div class="row" style="gap:40px;align-items:stretch;flex:1;">
+<div class="screen" style="flex:1;justify-content:center;gap:28px;padding:40px 44px;"><p class="bar">Pantalla del docente</p><p class="body" style="color:#0B1F3A;font-size:40px;font-weight:600;">Asociación guardada</p><div class="res wait" style="align-self:flex-start;"><x-icon name="Clock"></x-icon><p>Liberados: 0 de 6 · en proceso</p></div></div>
 <div class="farrow"><x-shape kind="arrow-right"></x-shape></div>
-<div class="screen" style="flex:1;"><p class="bar">Minutos después</p><p class="body" style="color:#0B1F3A;">Asociación guardada</p><div class="res good" style="align-self:flex-start;"><x-icon name="CheckCircle"></x-icon><p>Liberados: 6 de 6</p></div></div>
+<div class="screen" style="flex:1;justify-content:center;gap:28px;padding:40px 44px;"><p class="bar">Minutos después</p><p class="body" style="color:#0B1F3A;font-size:40px;font-weight:600;">Asociación guardada</p><div class="res good" style="align-self:flex-start;"><x-icon name="CheckCircle"></x-icon><p>Liberados: 6 de 6</p></div></div>
 </div>
-<div class="grid3" style="margin-top:64px;gap:40px;">
-<div class="ichip"><div class="ico navy"><x-icon name="Database"></x-icon></div><div><h3 style="font-size:30px;">Misma transacción</h3><p class="sub">El evento se guarda con el dato</p></div></div>
-<div class="ichip"><div class="ico navy"><x-icon name="Clock"></x-icon></div><div><h3 style="font-size:30px;">Conciliación</h3><p class="sub">Cada 15 minutos</p></div></div>
-<div class="ichip"><div class="ico navy"><x-icon name="Wrench"></x-icon></div><div><h3 style="font-size:30px;">Reproceso único</h3><p class="sub">Por ID: repetirlo agrega 0</p></div></div>
+<div class="grid3" style="margin-top:48px;gap:40px;">
+<div class="ichip"><div class="ico lg navy"><x-icon name="Database"></x-icon></div><div><h3>Misma transacción</h3><p class="sub">El evento se guarda con el dato</p></div></div>
+<div class="ichip"><div class="ico lg navy"><x-icon name="Clock"></x-icon></div><div><h3>Conciliación</h3><p class="sub">Cada 15 minutos</p></div></div>
+<div class="ichip"><div class="ico lg navy"><x-icon name="Wrench"></x-icon></div><div><h3>Reproceso único</h3><p class="sub">Por ID: repetirlo agrega 0</p></div></div>
 </div>
 <div class="foot"><p class="tag-ill">Pantalla ilustrativa · metas: 0 asociaciones sin liberar después de 30 min; 0 duplicados</p><p class="code">R12</p></div>
 <aside>Franco (1:30). Mensaje completo: Que algo se guarde no prueba que el proceso terminó; CGE lo controla solo. En la pantalla del docente: asociación guardada, registros liberados 0 de 6, en proceso; minutos después, 6 de 6. Tres mecanismos: el evento se guarda en la misma transacción que el dato; la conciliación corre cada 15 minutos; el reproceso es una sola vez por ID, así que repetirlo agrega 0. Si el orquestador no recibe el evento, la conciliación lo detecta y reprocesa sin duplicar. Metas: cero asociaciones sin liberar después de 30 minutos y cero duplicados.</aside>

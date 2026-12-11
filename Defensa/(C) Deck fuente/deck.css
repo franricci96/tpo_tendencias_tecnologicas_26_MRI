@@ -161,3 +161,16 @@ section.dark{background:var(--ink);color:var(--paper);}
 .chev{display:flex;align-items:center;justify-content:center;}
 .mid + p,.big + p{margin-top:10px;}
 .small + .mid,.small + .big{margin-top:8px;} .tag + h3{margin-top:6px;}
+/* perfil del comité al que le habla cada diapositiva */
+.aud{position:absolute;top:104px;right:128px;margin:0;padding:6px 16px;border:2px solid var(--blue);border-radius:999px;font-family:'JetBrains Mono',monospace;font-size:22px;font-weight:600;color:var(--blue);background:transparent;}
+.aud-in{font-family:'JetBrains Mono',monospace;font-size:22px;font-weight:600;color:var(--blue);margin:0;}
+/* escala para ocupar mejor el lienzo (11/12) */
+.body{font-size:31px;} .card .body{font-size:29px;} .small{font-size:26px;}
+.ichip h3{font-size:40px;} .ichip .sub{font-size:29px;} .ilist .ichip h3{font-size:36px;}
+.tbl{font-size:29px;} .ladder{gap:22px;} .ladder .step .tx{font-size:30px;} .res p{font-size:26px;} .res x-icon{width:40px;height:40px;flex-basis:40px;}
+.card h3{font-size:40px;} .nodecap{font-size:30px;} .nodesub{font-size:26px;} .legend p{font-size:26px;}
+.screen .bar{font-size:26px;}
+.fbox{padding:32px 24px;gap:12px;} .fbox h3{font-size:34px;} .fbox .small{font-size:27px;}
+.tl-dot .h{font-size:38px;} .tl-dot .small{font-size:27px;}
+.pill{font-size:26px;}
+.dark .aud{color:var(--cyan);border-color:var(--cyan);}
