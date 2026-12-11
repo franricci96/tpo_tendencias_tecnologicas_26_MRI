@@ -5,6 +5,7 @@ Cualquiera de los tres tiene que poder hacer un hito completo con lo que está e
 
 - **Qué es el producto y qué decidimos:** [CONTEXTO.md](CONTEXTO.md). Leerlo antes de empezar un hito.
 - **Cómo instalar Git y Obsidian:** [instructions.md](instructions.md).
+- **Defensa del TPO:** [Defensa/PLAN.md](Defensa/PLAN.md), con el guion, la especificación de diapositivas, el banco de preguntas y las hojas individuales.
 
 ## Qué hay en el repo
 
@@ -12,6 +13,7 @@ Cualquiera de los tres tiene que poder hacer un hito completo con lo que está e
 README.md        cómo trabajamos (esta página)
 CONTEXTO.md      producto, decisiones vigentes, invariantes y vocabulario
 H01.md … H16.md  un hito por archivo: es la FUENTE de cada entrega
+Defensa/         plan, diapositivas, preguntas y hojas para la defensa
 Diagramas/       H0X-diagrama.svg (fuente editable) y .png (para el Word)
 Entregas/        H0X.docx (para revisar) y G01-H0X.pdf (lo que se sube)
 Material/        guías, rúbricas y dataset de la cátedra
