@@ -1,0 +1,16 @@
+<section id="d15" lang="es" data-transition="fade">
+<p class="eyebrow">Guardado no es terminado</p>
+<h2 class="t">Que algo se guarde no prueba que el proceso terminó; CGE lo controla solo</h2>
+<div class="row" style="gap:40px;align-items:center;">
+<div class="screen" style="flex:1;"><p class="bar">Pantalla del docente</p><p class="body" style="color:#0B1F3A;">Asociación guardada · registros liberados: <b>0 de 6</b> (en proceso)</p></div>
+<div class="farrow"><x-shape kind="arrow-right"></x-shape></div>
+<div class="screen" style="flex:1;"><p class="bar">Minutos después</p><p class="body" style="color:#0B1F3A;">Asociación guardada · registros liberados: <b style="color:#0B6FA4;">6 de 6</b></p></div>
+</div>
+<div class="grid3" style="margin-top:56px;">
+<div class="step"><p class="n">1</p><p class="tx">Evento guardado en la misma transacción</p></div>
+<div class="step"><p class="n">2</p><p class="tx">Conciliación cada 15 min</p></div>
+<div class="step"><p class="n">3</p><p class="tx">Reproceso una sola vez por ID: repetirlo agrega 0</p></div>
+</div>
+<div class="foot"><p class="tag-ill">Pantalla ilustrativa · metas: 0 asociaciones sin liberar después de 30 min; 0 duplicados</p><p class="code">R12</p></div>
+<aside>Franco (1:30). Evento en la misma transacción, acuse por etapas, conciliación cada 15 minutos. Si el orquestador no recibe el evento, la conciliación lo detecta y reprocesa sin duplicar.</aside>
+</section>
