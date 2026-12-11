@@ -3,18 +3,18 @@
 <h2 class="t">Vocabulario de estados</h2>
 <div class="grid2" style="gap:24px 48px;">
 <div class="col" style="gap:14px;">
-<p class="small" style="font-weight:600;color:#0B1F3A;">Estados de consulta</p>
+<div class="colhead" style="margin:0;"><div class="ico sm navy"><x-icon name="CheckCircle"></x-icon></div><p class="small" style="font-weight:600;color:#0B1F3A;margin:0;">Estados de consulta</p></div>
 <p class="pill st-ok">VIGENTE</p><p class="small">Cumple el criterio y su versión no cambió en el origen</p>
 <p class="pill st-ins">INSUFICIENTE</p><p class="small">Tiene resultado y ninguno cumple</p>
 <p class="pill st-sin">SIN_EVIDENCIA</p><p class="small">No hay resultado: no significa que no domine</p>
 <p class="pill st-rev">REQUIERE_REVALIDACIÓN</p><p class="small">Por plazo, por cambio en el origen o por sesión comprometida</p>
 </div>
 <div class="col" style="gap:18px;">
-<p class="small" style="font-weight:600;color:#0B1F3A;">Pedido de revalidación</p>
+<div class="colhead" style="margin:0;"><div class="ico sm wait"><x-icon name="Clock"></x-icon></div><p class="small" style="font-weight:600;color:#0B1F3A;margin:0;">Pedido de revalidación</p></div>
 <p class="small">REVALIDACIÓN_PEDIDA → VIGENTE (confirma) / OBSERVADA (corrige) / REVALIDACIÓN_VENCIDA (5 días hábiles, va a coordinación)</p>
-<p class="small" style="font-weight:600;color:#0B1F3A;">Propuestas al coordinador</p>
+<div class="colhead" style="margin:0;"><div class="ico sm navy"><x-icon name="Lightbulb"></x-icon></div><p class="small" style="font-weight:600;color:#0B1F3A;margin:0;">Propuestas al coordinador</p></div>
 <p class="small">No son estados ni cambian el estado de la capacidad: las 6 reglas en orden.</p>
-<p class="small" style="font-weight:600;color:#0B1F3A;">Si algo no se puede completar</p>
+<div class="colhead" style="margin:0;"><div class="ico sm none"><x-icon name="Warning"></x-icon></div><p class="small" style="font-weight:600;color:#0B1F3A;margin:0;">Si algo no se puede completar</p></div>
 <p class="small">«Consulta no completada» · «referencia no verificable»</p>
 </div>
 </div>

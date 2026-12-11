@@ -17,3 +17,7 @@ Pedile a tu Claude algo como: "Creá un deck de Claude Slides a partir de los ar
 - Ámbar: en espera, provisional, a verificar (REQUIERE_REVALIDACIÓN).
 - Gris: sin dato, descartado, la alternativa de hoy (SIN_EVIDENCIA).
 - Azul noche y azul medio: estructura neutra, reglas, umbrales y restricciones.
+
+## Iconografía
+
+Cada concepto lleva un ícono en una ficha de color, con el mismo código de colores. El texto largo está en las notas del orador de cada diapositiva. Los íconos son los de Claude Slides (`<x-icon>`) más algunos dibujados en SVG (acta en papel, eslabón cortado, visor de RV). Los íconos no se dibujan dentro de tablas: van en filas armadas con `<div>`.

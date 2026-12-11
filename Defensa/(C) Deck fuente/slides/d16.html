@@ -3,15 +3,23 @@
 <h2 class="t">El instituto usa CGE como servicio, sin operar infraestructura, y sus datos nunca se mezclan con los de otra institución</h2>
 <div class="row" style="gap:48px;align-items:flex-start;">
 <div class="col" style="flex:1.5;gap:16px;">
-<div class="layer" style="background:#E8EEF4;"><h3>El instituto</h3><p class="small">Navegador</p></div>
-<div class="layer" style="background:#E3F4FC;"><h3>La startup</h3><p class="small">Aplicación compartida y autorización</p></div>
-<div class="layer" style="background:#0B1F3A;flex-direction:column;align-items:flex-start;gap:16px;"><h3 style="color:#F4F7FA;">Proveedor cloud</h3><p class="small" style="color:#BFE3F5;">Una instancia de base compartida con <b style="color:#F4F7FA;">una base lógica por institución</b>: credencial, backup y exportación propios</p></div>
+<div class="layer" style="background:#E8EEF4;justify-content:flex-start;"><div class="ico sm none" style="background:#FFFFFF;"><x-icon name="Globe"></x-icon></div><h3>El instituto</h3><p class="small" style="margin-left:auto;">Navegador</p></div>
+<div class="layer" style="background:#E3F4FC;justify-content:flex-start;"><div class="ico sm" style="background:#FFFFFF;"><x-icon name="Settings"></x-icon></div><h3>La startup</h3><p class="small" style="margin-left:auto;">App compartida y autorización</p></div>
+<div class="layer" style="background:#0B1F3A;flex-direction:column;align-items:stretch;gap:20px;">
+<div class="row" style="gap:32px;align-items:center;"><div class="ico sm navy" style="background:#13305A;"><x-icon name="Cloud"></x-icon></div><h3 style="color:#F4F7FA;">Proveedor cloud</h3></div>
+<div class="row" style="gap:20px;">
+<div class="res good" style="flex:1;background:#13305A;"><x-icon name="Database" style="color:#4CC9F0;"></x-icon><p style="color:#F4F7FA;">Instituto A</p></div>
+<div class="res good" style="flex:1;background:#13305A;"><x-icon name="Database" style="color:#4CC9F0;"></x-icon><p style="color:#F4F7FA;">Instituto B</p></div>
+<div class="res good" style="flex:1;background:#13305A;"><x-icon name="Database" style="color:#4CC9F0;"></x-icon><p style="color:#F4F7FA;">Instituto C</p></div>
 </div>
-<div class="col" style="flex:1;">
-<div class="card blue"><p class="small" style="color:#0B1F3A;">Servicio gestionado</p><p class="big">USD 885</p><p class="body">por mes, contra USD 1.220 en máquinas propias. Operación: de 30 a 12 h/mes.</p></div>
-<p class="small">Descartado: una sola base con todas las instituciones. Un error expondría datos de otra.</p>
+<p class="small" style="color:#BFE3F5;">Una base lógica por institución: credencial, backup y exportación propios</p>
+</div>
+</div>
+<div class="col" style="flex:1;gap:24px;">
+<div class="card blue"><p class="small" style="color:#0B1F3A;">Servicio gestionado, por mes</p><p class="big">USD 885</p><p class="body">vs USD 1.220 en máquinas propias · operación 30 → 12 h/mes</p></div>
+<div class="res none" style="align-self:flex-start;"><x-icon name="Warning"></x-icon><p>Descartado: una base para todos</p></div>
 </div>
 </div>
 <div class="foot"><p class="lbl">Costos didácticos del curso · costo de la startup, incluido en el abono</p><p class="code">R04</p></div>
-<aside>Franco (1:45). SaaS sobre PaaS, aislamiento bridge: aplicación compartida y una base lógica por institución. Una base por institución quiere decir que los datos de ustedes nunca se mezclan con los de otro.</aside>
+<aside>Franco (1:45). SaaS sobre PaaS, aislamiento bridge. El instituto entra por el navegador; la startup opera la aplicación compartida y la autorización; el proveedor cloud corre una instancia de base compartida con una base lógica por institución, con credencial, backup y exportación propios. Una base por institución quiere decir que los datos de ustedes nunca se mezclan con los de otro. Servicio gestionado: USD 885 por mes, contra USD 1.220 en máquinas propias; la operación baja de 30 a 12 horas por mes. Descartamos una sola base con todas las instituciones: un error expondría datos de otra.</aside>
 </section>
