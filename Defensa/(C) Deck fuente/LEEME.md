@@ -1,6 +1,8 @@
 # Deck de la defensa: archivos fuente
 
-Estos son los archivos del deck de Claude Slides que usamos para la defensa: 51 diapositivas. Del bloque principal son d01 a d29, del respaldo para las preguntas r01 a r16 y del apéndice a1 a a6. Cada diapositiva trae sus notas del orador.
+Estos son los archivos del deck de Claude Slides que usamos para la defensa: 55 diapositivas. El bloque principal va de d01 a d29 más cuatro diapositivas de hilo narrativo (ruta, parte2, parte3 y cierre), el respaldo para las preguntas es r01 a r16 y el apéndice a1 a a6.
+
+El bloque principal tiene tres partes: parte 1, pitch (Juan Manuel); parte 2, técnica (Franco); parte 3, pitch (Tobías). El orden real está en `deck.json`, no en el número del archivo: por ejemplo, d05 va después de d08 y la parte técnica abre con d14. Cada diapositiva trae sus notas del orador.
 
 - `deck.json`: orden de las diapositivas, secciones por bloque y fuentes (Sora, Manrope, JetBrains Mono).
 - `deck.css`: paleta y estilos compartidos.
