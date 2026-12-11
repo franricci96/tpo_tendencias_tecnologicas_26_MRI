@@ -7,6 +7,7 @@ Plan de la defensa del proyecto completo, en su última versión (las v2 de H01�
 | [PLAN.md](PLAN.md) | Enfoque, reparto, guion con tiempos, frases literales, estrategia de preguntas, ensayo y checklist (esta página) |
 | [DIAPOSITIVAS.md](DIAPOSITIVAS.md) | Especificación de cada diapositiva: mensaje, contenido, visual y datos exactos. **Se le pasa entera a Claude Slides** |
 | [PREGUNTAS.md](PREGUNTAS.md) | Banco de preguntas y respuestas: las del profesor (H01–H13), las probables de H14–H16, las del comité por rol, las de no técnicos, las personales y las trampa |
+| [REPASO.md](REPASO.md) | Resumen simple de cada hito, con foco en las decisiones, para repasar primero |
 | [HOJAS.md](HOJAS.md) | Hoja individual: los 15 números y las 10 decisiones que los tres saben de memoria, más la parte de cada uno |
 
 ## 1. Formato y encuadre

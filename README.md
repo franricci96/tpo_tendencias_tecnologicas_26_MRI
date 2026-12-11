@@ -5,7 +5,7 @@ Cualquiera de los tres tiene que poder hacer un hito completo con lo que está e
 
 - **Qué es el producto y qué decidimos:** [CONTEXTO.md](CONTEXTO.md). Leerlo antes de empezar un hito.
 - **Cómo instalar Git y Obsidian:** [instructions.md](instructions.md).
-- **Defensa del TPO:** [Defensa/PLAN.md](Defensa/PLAN.md), con el guion, la especificación de diapositivas, el banco de preguntas y las hojas individuales.
+- **Defensa del TPO:** [Defensa/PLAN.md](Defensa/PLAN.md), con el guion, la especificación de diapositivas, el banco de preguntas, el repaso de los 16 hitos y las hojas individuales.
 
 ## Qué hay en el repo
 
